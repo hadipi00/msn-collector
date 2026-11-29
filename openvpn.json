@@ -2,8 +2,8 @@
   "project": "MSN Collector",
   "developer": "Mehdi Sedighinasab",
   "protocol": "OpenVPN",
-  "last_update": "2026-11-29T20:26:02+00:00",
-  "total": 31,
+  "last_update": "2026-11-29T21:51:03+00:00",
+  "total": 30,
   "countries": [
     {
       "country": "United-States",
@@ -21,19 +21,19 @@
       "country": "Germany",
       "country_code": "DE",
       "flag": "🇩🇪",
-      "count": 7
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "flag": "🇨🇦",
-      "count": 4
+      "count": 8
     },
     {
       "country": "France",
       "country_code": "FR",
       "flag": "🇫🇷",
       "count": 4
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "flag": "🇨🇦",
+      "count": 2
     }
   ],
   "configs": [
@@ -58,28 +58,6 @@
       "transport": "TCP",
       "server": "144.217.253.149",
       "collected_at": "2026-11-03T15:11:53+00:00"
-    },
-    {
-      "id": "ovpn-81bbac7e2df48ade",
-      "filename": "mehdisedighinasab-Canada-1-UDP-25000.ovpn",
-      "country": "Canada",
-      "country_code": "CA",
-      "flag": "🇨🇦",
-      "port": 25000,
-      "transport": "UDP",
-      "server": "144.217.253.149",
-      "collected_at": "2026-11-03T15:11:55+00:00"
-    },
-    {
-      "id": "ovpn-cd4157fb09507cfc",
-      "filename": "mehdisedighinasab-Canada-1-UDP-53.ovpn",
-      "country": "Canada",
-      "country_code": "CA",
-      "flag": "🇨🇦",
-      "port": 53,
-      "transport": "UDP",
-      "server": "144.217.253.149",
-      "collected_at": "2026-11-03T15:11:54+00:00"
     },
     {
       "id": "ovpn-cdec1e2a38dc0aba",
@@ -201,6 +179,17 @@
       "transport": "UDP",
       "server": "51.75.145.220",
       "collected_at": "2026-11-03T15:12:12+00:00"
+    },
+    {
+      "id": "ovpn-360d5db91848f75d",
+      "filename": "mehdisedighinasab-Germany-2-UDP-53.ovpn",
+      "country": "Germany",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "port": 53,
+      "transport": "UDP",
+      "server": "51.75.145.220",
+      "collected_at": "2026-11-03T15:12:11+00:00"
     },
     {
       "id": "ovpn-8eba5b7ac67ebb6a",
