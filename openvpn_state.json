@@ -784,6 +784,7 @@
   "manifest": {
     "mehdisedighinasab-United-States-1-TCP-443.ovpn": "71b7585947b54c2678dbcdb8adb5b33ba1cc89fd65b6cb0d3943e07444a74fd2",
     "mehdisedighinasab-United-States-1-TCP-80.ovpn": "722b35a8a25111e38fc099d82f050ede8a5cdcbcd88a9c3061bff101217d9dc0",
+    "mehdisedighinasab-United-States-1-UDP-53.ovpn": "203bd75cc677608c4264979a9577dea77a91ea1538622b35b6691bb97968fe91",
     "mehdisedighinasab-United-States-1-UDP-25000.ovpn": "2ace8fc5dbb1d95919e41f63a2515157dd9bf3ec3c6bb87ea1c6cb3d78bc507d",
     "mehdisedighinasab-United-States-2-TCP-443.ovpn": "269725a3bdf551591e038a980436a6b87d8cf07543f54c74420e47d61059a061",
     "mehdisedighinasab-United-States-2-TCP-80.ovpn": "0c87001815ebffaa50a423f743becadae05ef70c6fdb167f7b53e7dde15cf11e",
@@ -807,24 +808,15 @@
     "mehdisedighinasab-Germany-1-UDP-25000.ovpn": "71abda10f08809a78c5a210f39aab1a9dc6975f7631bdd68b057e640cfb1b4e4",
     "mehdisedighinasab-Germany-2-TCP-443.ovpn": "426245515aee31a5cf6c6d0dfc9d86eca8be5fdcd6b40a89928d633c761eaab2",
     "mehdisedighinasab-Germany-2-TCP-80.ovpn": "b8ea7a3b0a0c30304fcc4b4c4aefe3adfce041adcf0ddd031c2e53f8cf738959",
-    "mehdisedighinasab-Germany-2-UDP-53.ovpn": "2f00ea0572c752e2803a662aed613c861a8caa312bb5aadc22864024c52c56e5",
     "mehdisedighinasab-Germany-2-UDP-25000.ovpn": "25ec3be2e04e6ad8ee20c4d3a051c2856d5da1e3575c49f6eb232e002b1a5cac",
     "mehdisedighinasab-France-2-TCP-443.ovpn": "6426893339b842862826f7e0a59f05c1d0b118cec49eb3d73c88138e698e7042",
     "mehdisedighinasab-France-2-TCP-80.ovpn": "936d4f397d66c97232d415ac5731d56436e238d9a29d412851afc58b6a878c26",
     "mehdisedighinasab-France-2-UDP-53.ovpn": "4b40bca7ccef7c0ee760aa0925e2a47b6e3bf78e36fb9fdbbcbc180bd8cc51dd",
     "mehdisedighinasab-France-2-UDP-25000.ovpn": "9d808bef7e4de4ba75afc9e5e2dcfdc3548a0ee3580e3c52319378d8ff1dd527",
-    "openvpn.json": "c066e5faf40ec2c132b6d0c4f477225fd0aff0f5cfc2bcc0d37fcf0b176e85c3",
+    "openvpn.json": "7b579bb9e02d3610f1752e206c07ea78b2c5a94c5c0d2345a05b882a11f8645d",
     "README.txt": "5555c73b7c991123012fcbf565e1563aaefe78aa29812148dbbfcafcb08ec985"
   },
   "runs": [
-    {
-      "ts": "2026-11-28T14:24:40+00:00",
-      "new_configs": 0,
-      "duplicates": 40,
-      "invalid": 0,
-      "vpnbook_new": 0,
-      "duration_sec": 20.8
-    },
     {
       "ts": "2026-11-28T16:25:10+00:00",
       "new_configs": 0,
@@ -896,6 +888,14 @@
       "invalid": 0,
       "vpnbook_new": 0,
       "duration_sec": 21.8
+    },
+    {
+      "ts": "2026-11-29T06:25:29+00:00",
+      "new_configs": 0,
+      "duplicates": 40,
+      "invalid": 0,
+      "vpnbook_new": 0,
+      "duration_sec": 28.0
     }
   ],
   "manifest_vpnbook": {
