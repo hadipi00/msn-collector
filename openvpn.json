@@ -2,9 +2,15 @@
   "project": "MSN Collector",
   "developer": "Mehdi Sedighinasab",
   "protocol": "OpenVPN",
-  "last_update": "2026-11-29T00:25:56+00:00",
-  "total": 31,
+  "last_update": "2026-11-29T02:25:56+00:00",
+  "total": 32,
   "countries": [
+    {
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "count": 8
+    },
     {
       "country": "United-Kingdom",
       "country_code": "GB",
@@ -16,12 +22,6 @@
       "country_code": "DE",
       "flag": "🇩🇪",
       "count": 8
-    },
-    {
-      "country": "United-States",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "count": 7
     },
     {
       "country": "Canada",
@@ -366,6 +366,17 @@
       "transport": "TCP",
       "server": "147.135.37.178",
       "collected_at": "2026-11-03T15:11:50+00:00"
+    },
+    {
+      "id": "ovpn-9118e4447fda3dbf",
+      "filename": "mehdisedighinasab-United-States-2-UDP-25000.ovpn",
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "port": 25000,
+      "transport": "UDP",
+      "server": "147.135.37.178",
+      "collected_at": "2026-11-03T15:11:51+00:00"
     },
     {
       "id": "ovpn-89cd142d29371aa6",
