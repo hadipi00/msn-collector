@@ -2,9 +2,15 @@
   "project": "MSN Collector",
   "developer": "Mehdi Sedighinasab",
   "protocol": "OpenVPN",
-  "last_update": "2026-12-01T00:26:06+00:00",
-  "total": 30,
+  "last_update": "2026-12-01T02:26:04+00:00",
+  "total": 31,
   "countries": [
+    {
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "count": 8
+    },
     {
       "country": "United-Kingdom",
       "country_code": "GB",
@@ -12,16 +18,10 @@
       "count": 8
     },
     {
-      "country": "United-States",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "count": 7
-    },
-    {
       "country": "Germany",
       "country_code": "DE",
       "flag": "🇩🇪",
-      "count": 7
+      "count": 8
     },
     {
       "country": "Canada",
@@ -33,7 +33,7 @@
       "country": "France",
       "country_code": "FR",
       "flag": "🇫🇷",
-      "count": 4
+      "count": 3
     }
   ],
   "configs": [
@@ -115,17 +115,6 @@
       "collected_at": "2026-11-03T15:12:16+00:00"
     },
     {
-      "id": "ovpn-7c110452ab404d3a",
-      "filename": "mehdisedighinasab-France-2-UDP-53.ovpn",
-      "country": "France",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "port": 53,
-      "transport": "UDP",
-      "server": "5.196.64.231",
-      "collected_at": "2026-11-03T15:12:16+00:00"
-    },
-    {
       "id": "ovpn-3f88c08c52b6e67e",
       "filename": "mehdisedighinasab-Germany-1-TCP-443.ovpn",
       "country": "Germany",
@@ -201,6 +190,17 @@
       "transport": "UDP",
       "server": "51.75.145.220",
       "collected_at": "2026-11-03T15:12:12+00:00"
+    },
+    {
+      "id": "ovpn-360d5db91848f75d",
+      "filename": "mehdisedighinasab-Germany-2-UDP-53.ovpn",
+      "country": "Germany",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "port": 53,
+      "transport": "UDP",
+      "server": "51.75.145.220",
+      "collected_at": "2026-11-03T15:12:11+00:00"
     },
     {
       "id": "ovpn-8eba5b7ac67ebb6a",
@@ -363,6 +363,17 @@
       "country_code": "US",
       "flag": "🇺🇸",
       "port": 25000,
+      "transport": "UDP",
+      "server": "147.135.37.178",
+      "collected_at": "2026-11-03T15:11:51+00:00"
+    },
+    {
+      "id": "ovpn-89cd142d29371aa6",
+      "filename": "mehdisedighinasab-United-States-2-UDP-53.ovpn",
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "port": 53,
       "transport": "UDP",
       "server": "147.135.37.178",
       "collected_at": "2026-11-03T15:11:51+00:00"
