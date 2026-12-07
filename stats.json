@@ -1,13 +1,14 @@
 {
-  "last_update": "2026-12-07 10:23:08 UTC",
-  "duration_sec": 175.0,
-  "sources_ok": 83,
-  "sources_failed": 10,
+  "last_update": "2026-12-07 12:23:06 UTC",
+  "duration_sec": 164.9,
+  "sources_ok": 82,
+  "sources_failed": 11,
   "failed_sources": [
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub1.txt",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub2.txt",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub3.txt",
     "https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_base64_Sub.txt",
+    "https://gitlab.com/china-group1/china-project/-/raw/main/mahsa",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vmess.txt",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/trojan.txt",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/ss.txt",
@@ -15,89 +16,93 @@
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/ssr.txt"
   ],
-  "raw_configs": 147856,
-  "unique_configs": 62170,
-  "duplicates_removed": 85686,
-  "alive_configs": 26732,
+  "raw_configs": 146821,
+  "unique_configs": 61721,
+  "duplicates_removed": 85100,
+  "alive_configs": 28294,
   "protocols": {
-    "vless": 17568,
-    "ss": 2011,
-    "trojan": 3427,
-    "vmess": 3686,
-    "hysteria2": 18,
+    "ss": 2100,
+    "vless": 18539,
+    "trojan": 3458,
+    "vmess": 4076,
+    "hysteria2": 55,
+    "ssr": 44,
     "tuic": 22
   },
   "countries": {
-    "CA": 13317,
-    "US": 4328,
-    "DE": 1315,
-    "NL": 984,
-    "GB": 778,
-    "RU": 610,
-    "SG": 461,
-    "FR": 428,
-    "SE": 363,
-    "IR": 326,
-    "JP": 320,
-    "FI": 309,
-    "BZ": 261,
-    "CR": 228,
-    "TR": 220,
-    "HK": 186,
-    "PL": 176,
-    "CY": 169,
-    "KZ": 148,
-    "SC": 133,
-    "ES": 119,
-    "IT": 96,
-    "CH": 83,
-    "KR": 75,
-    "CZ": 74,
-    "AT": 70,
-    "EE": 67,
-    "AU": 65,
-    "CN": 61,
-    "BG": 59,
-    "CW": 59,
-    "UA": 58,
-    "BR": 54,
-    "LV": 52,
-    "LT": 51,
-    "AE": 48,
-    "RO": 46,
-    "IE": 41,
-    "HU": 35,
-    "IN": 34,
-    "ZA": 33,
-    "AL": 28,
-    "TW": 28,
-    "DK": 21,
+    "CA": 13669,
+    "US": 4631,
+    "DE": 1546,
+    "NL": 1035,
+    "GB": 812,
+    "RU": 673,
+    "SG": 627,
+    "FR": 438,
+    "IR": 435,
+    "SE": 379,
+    "JP": 361,
+    "FI": 338,
+    "BZ": 260,
+    "TR": 250,
+    "CR": 227,
+    "HK": 213,
+    "PL": 192,
+    "CY": 178,
+    "KZ": 146,
+    "SC": 134,
+    "ES": 122,
+    "IT": 99,
+    "CH": 90,
+    "CZ": 79,
+    "AU": 77,
+    "KR": 76,
+    "EE": 76,
+    "AT": 72,
+    "BG": 65,
+    "CN": 63,
+    "CW": 58,
+    "UA": 57,
+    "BR": 56,
+    "LT": 54,
+    "LV": 53,
+    "RO": 51,
+    "AE": 51,
+    "IE": 40,
+    "HU": 34,
+    "IN": 33,
+    "AL": 32,
+    "ZA": 32,
+    "TW": 27,
+    "DK": 23,
+    "BE": 23,
     "PH": 20,
-    "BE": 20,
-    "MD": 17,
+    "ID": 19,
+    "MD": 18,
+    "MX": 18,
+    "IL": 17,
     "TH": 17,
-    "MX": 17,
-    "IL": 16,
+    "MY": 15,
     "NO": 15,
     "SA": 15,
-    "ID": 14,
-    "MY": 13,
-    "LU": 13,
     "BY": 13,
+    "LU": 12,
+    "NE": 11,
     "VN": 11,
-    "NE": 10,
     "NZ": 9,
     "IM": 9,
     "RS": 7,
-    "SI": 6,
+    "SI": 5,
     "AM": 5,
     "GE": 5,
-    "NG": 4,
     "AR": 4,
     "IQ": 4,
+    "AZ": 4,
     "MT": 4,
     "CL": 3,
+    "GR": 3,
     "VG": 3,
+    "SK": 3,
+    "NG": 3,
     "PK": 3,
     "PT": 3,
     "MA": 3,
@@ -105,145 +110,137 @@
     "MN": 2,
     "OM": 2,
     "IS": 2,
-    "GR": 2,
-    "SK": 2,
     "KH": 2,
     "PA": 2,
     "EC": 2,
     "TN": 2,
-    "LY": 1,
     "KW": 1,
     "KG": 1,
     "UZ": 1,
     "MK": 1,
     "LI": 1,
-    "AZ": 1,
     "EG": 1,
-    "GT": 1,
     "PY": 1,
     "BH": 1,
-    "PE": 1
+    "PE": 1,
+    "GT": 1
   },
   "source_stats": {
     "https://outlinekeys.com/sitemap.xml": {
       "total": 19313,
-      "alive": 7785
+      "alive": 7815
     },
     "https://raw.githubusercontent.com/LalatinaHub/Mineral/refs/heads/master/result/nodes": {
       "total": 17576,
-      "alive": 11241
+      "alive": 11540
     },
     "https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt": {
       "total": 13665,
-      "alive": 5207
+      "alive": 5511
     },
     "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub_all.txt": {
       "total": 13029,
-      "alive": 5577
+      "alive": 6132
     },
     "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Vmess.txt": {
       "total": 7090,
-      "alive": 3621
+      "alive": 3998
     },
     "https://trojanvmess.pages.dev/cmcm?b64": {
-      "total": 4543,
-      "alive": 1450
+      "total": 4465,
+      "alive": 1483
     },
     "https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Vless.txt": {
       "total": 3480,
-      "alive": 1446
+      "alive": 1660
     },
     "https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt": {
       "total": 3253,
-      "alive": 1454
+      "alive": 1642
     },
     "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/vless": {
-      "total": 2860,
-      "alive": 1274
+      "total": 2795,
+      "alive": 1337
     },
     "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/vless_iran.txt": {
       "total": 2343,
-      "alive": 768
+      "alive": 837
     },
     "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Germany.txt": {
       "total": 1536,
-      "alive": 411
+      "alive": 531
     },
     "https://raw.githubusercontent.com/10ium/V2Hub3/main/merged_base64": {
       "total": 1351,
-      "alive": 994
+      "alive": 1138
     },
     "https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/ShadowSocks.txt": {
       "total": 1267,
-      "alive": 665
+      "alive": 704
     },
     "https://raw.githubusercontent.com/aqayerez/MatnOfficial-VPN/refs/heads/main/MatnOfficial": {
       "total": 757,
-      "alive": 425
-    },
-    "https://gitlab.com/china-group1/china-project/-/raw/main/mahsa": {
-      "total": 655,
-      "alive": 235
+      "alive": 445
     },
     "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/ss": {
-      "total": 593,
+      "total": 582,
       "alive": 351
     },
     "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt": {
       "total": 454,
-      "alive": 78
+      "alive": 81
     },
     "https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Trojan.txt": {
       "total": 442,
-      "alive": 266
+      "alive": 274
     },
     "https://raw.githubusercontent.com/10ium/V2Hub3/refs/heads/main/Split/Normal/reality": {
       "total": 441,
-      "alive": 278
+      "alive": 366
     },
     "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/ss_iran.txt": {
       "total": 370,
-      "alive": 89
-    },
-    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt": {
-      "total": 366,
-      "alive": 271
+      "alive": 86
     },
     "https://raw.githubusercontent.com/ndsphonemy/proxy-sub/refs/heads/main/speed.txt": {
       "total": 340,
       "alive": 86
     },
+    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt": {
+      "total": 334,
+      "alive": 251
+    },
     "https://raw.githubusercontent.com/10ium/V2Hub3/refs/heads/main/Split/Normal/shadowsocks": {
       "total": 331,
-      "alive": 312
+      "alive": 319
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub6.txt": {
       "total": 301,
-      "alive": 162
+      "alive": 169
     },
     "https://shadowmere.akiel.dev/api/b64sub/": {
-      "total": 281,
-      "alive": 273
+      "total": 301,
+      "alive": 296
     },
     "https://shadowmere.xyz/api/b64sub/": {
-      "total": 281,
-      "alive": 273
+      "total": 301,
+      "alive": 296
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub7.txt": {
       "total": 258,
-      "alive": 94
+      "alive": 115
     },
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector_Py/refs/heads/main/sub/Mix/mix.txt": {
       "total": 239,
-      "alive": 112
+      "alive": 107
     },
     "https://sub.irys.dpdns.org/auto": {
       "total": 223,
-      "alive": 47
+      "alive": 51
     },
     "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Hysteria2.txt": {
       "total": 221,
-      "alive": 12
+      "alive": 46
     },
     "https://raw.githubusercontent.com/therealaleph/Iran-configs/refs/heads/main/ir_configs.txt": {
       "total": 217,
@@ -251,23 +248,19 @@
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub8.txt": {
       "total": 210,
-      "alive": 95
+      "alive": 102
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt": {
       "total": 204,
-      "alive": 123
+      "alive": 122
     },
     "https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt": {
       "total": 189,
-      "alive": 34
+      "alive": 32
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub2.txt": {
       "total": 182,
-      "alive": 91
-    },
-    "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/trojan": {
-      "total": 175,
-      "alive": 139
+      "alive": 87
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub4.txt": {
       "total": 174,
@@ -277,13 +270,17 @@
       "total": 174,
       "alive": 12
     },
+    "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/trojan": {
+      "total": 171,
+      "alive": 136
+    },
     "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt": {
       "total": 155,
-      "alive": 80
+      "alive": 112
     },
     "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-uri": {
       "total": 144,
-      "alive": 123
+      "alive": 131
     },
     "https://raw.githubusercontent.com/Stinsonysm/GO_V2rayCollector/refs/heads/main/trojan_iran.txt": {
       "total": 139,
@@ -291,15 +288,15 @@
     },
     "https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/refs/heads/main/servers.txt": {
       "total": 135,
-      "alive": 92
+      "alive": 96
     },
     "https://raw.githubusercontent.com/misersun/config003/main/config_all.yaml": {
       "total": 128,
-      "alive": 90
+      "alive": 91
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub3.txt": {
       "total": 102,
-      "alive": 68
+      "alive": 65
     },
     "https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/ss_iran.txt": {
       "total": 91,
@@ -307,27 +304,27 @@
     },
     "https://raw.githubusercontent.com/Proxydaemitelegram/Proxydaemi44/refs/heads/main/Proxydaemi44": {
       "total": 88,
-      "alive": 25
+      "alive": 28
     },
     "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/iran_top100_checked.txt": {
       "total": 86,
-      "alive": 66
-    },
-    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt": {
-      "total": 82,
-      "alive": 77
+      "alive": 67
     },
     "https://raw.githubusercontent.com/NiREvil/vless/main/sub/singbox.json": {
       "total": 81,
-      "alive": 71
+      "alive": 74
+    },
+    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt": {
+      "total": 80,
+      "alive": 77
     },
     "https://raw.githubusercontent.com/Mosifree/-FREE2CONFIG/refs/heads/main/Reality": {
       "total": 80,
-      "alive": 61
+      "alive": 67
     },
     "https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/vless_iran.txt": {
       "total": 74,
-      "alive": 20
+      "alive": 21
     },
     "https://raw.githubusercontent.com/coldwater-10/V2ray-Config-Lite/main/Splitted-By-Protocol/tuic.txt": {
       "total": 70,
@@ -355,11 +352,11 @@
     },
     "https://rahi-eq3.pages.dev/api/configs?limit=all": {
       "total": 11,
-      "alive": 9
+      "alive": 8
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub": {
-      "total": 9,
-      "alive": 9
+      "total": 10,
+      "alive": 10
     },
     "https://raw.githubusercontent.com/valid7996/Gozargah/refs/heads/main/Gozargah.yaml": {
       "total": 6,
@@ -420,6 +417,9 @@
     "https://raw.githubusercontent.com/Mosifree/-FREE2CONFIG/refs/heads/main/Vless": {
       "total": 0,
       "alive": 0
+    },
+    "https://gitlab.com/china-group1/china-project/-/raw/main/mahsa": {
+      "error": "fetch failed"
     },
     "https://raw.githubusercontent.com/hiddify/hiddify-app/refs/heads/main/test.configs/mahsa": {
       "total": 0,
