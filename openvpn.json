@@ -2,15 +2,9 @@
   "project": "MSN Collector",
   "developer": "Mehdi Sedighinasab",
   "protocol": "OpenVPN",
-  "last_update": "2026-12-09T04:52:22+00:00",
-  "total": 38,
+  "last_update": "2026-12-09T06:26:09+00:00",
+  "total": 35,
   "countries": [
-    {
-      "country": "United-States",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "count": 8
-    },
     {
       "country": "Canada",
       "country_code": "CA",
@@ -18,15 +12,15 @@
       "count": 8
     },
     {
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "count": 7
+    },
+    {
       "country": "Germany",
       "country_code": "DE",
       "flag": "🇩🇪",
-      "count": 8
-    },
-    {
-      "country": "United-Kingdom",
-      "country_code": "GB",
-      "flag": "🇬🇧",
       "count": 7
     },
     {
@@ -34,6 +28,12 @@
       "country_code": "FR",
       "flag": "🇫🇷",
       "count": 7
+    },
+    {
+      "country": "United-Kingdom",
+      "country_code": "GB",
+      "flag": "🇬🇧",
+      "count": 6
     }
   ],
   "configs": [
@@ -148,17 +148,6 @@
       "collected_at": "2026-11-03T15:12:13+00:00"
     },
     {
-      "id": "ovpn-48033732a32b186b",
-      "filename": "mehdisedighinasab-France-1-UDP-25000.ovpn",
-      "country": "France",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "port": 25000,
-      "transport": "UDP",
-      "server": "5.196.64.200",
-      "collected_at": "2026-11-03T15:12:14+00:00"
-    },
-    {
       "id": "ovpn-6f652a6ab99bfab0",
       "filename": "mehdisedighinasab-France-1-UDP-53.ovpn",
       "country": "France",
@@ -203,6 +192,17 @@
       "collected_at": "2026-11-03T15:12:16+00:00"
     },
     {
+      "id": "ovpn-7c110452ab404d3a",
+      "filename": "mehdisedighinasab-France-2-UDP-53.ovpn",
+      "country": "France",
+      "country_code": "FR",
+      "flag": "🇫🇷",
+      "port": 53,
+      "transport": "UDP",
+      "server": "5.196.64.231",
+      "collected_at": "2026-11-03T15:12:16+00:00"
+    },
+    {
       "id": "ovpn-3f88c08c52b6e67e",
       "filename": "mehdisedighinasab-Germany-1-TCP-443.ovpn",
       "country": "Germany",
@@ -223,17 +223,6 @@
       "transport": "TCP",
       "server": "51.75.145.20",
       "collected_at": "2026-11-03T15:12:08+00:00"
-    },
-    {
-      "id": "ovpn-1c1cec271a7919ec",
-      "filename": "mehdisedighinasab-Germany-1-UDP-25000.ovpn",
-      "country": "Germany",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "port": 25000,
-      "transport": "UDP",
-      "server": "51.75.145.20",
-      "collected_at": "2026-11-03T15:12:09+00:00"
     },
     {
       "id": "ovpn-4864dd8e4dd55925",
@@ -357,17 +346,6 @@
       "collected_at": "2026-11-03T15:12:07+00:00"
     },
     {
-      "id": "ovpn-c681def18a12e59d",
-      "filename": "mehdisedighinasab-United-Kingdom-2-UDP-53.ovpn",
-      "country": "United-Kingdom",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "port": 53,
-      "transport": "UDP",
-      "server": "145.239.255.68",
-      "collected_at": "2026-11-03T15:12:06+00:00"
-    },
-    {
       "id": "ovpn-632ac555b3b980e6",
       "filename": "mehdisedighinasab-United-States-1-TCP-443.ovpn",
       "country": "United-States",
@@ -440,17 +418,6 @@
       "country_code": "US",
       "flag": "🇺🇸",
       "port": 25000,
-      "transport": "UDP",
-      "server": "147.135.37.178",
-      "collected_at": "2026-11-03T15:11:51+00:00"
-    },
-    {
-      "id": "ovpn-89cd142d29371aa6",
-      "filename": "mehdisedighinasab-United-States-2-UDP-53.ovpn",
-      "country": "United-States",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "port": 53,
       "transport": "UDP",
       "server": "147.135.37.178",
       "collected_at": "2026-11-03T15:11:51+00:00"
