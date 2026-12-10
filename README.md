@@ -144,8 +144,9 @@ bash run.sh                     # هر چهار + پوش | all four + push
 |------|--------|--------|
 | [proxybolt.link](https://proxybolt.link/) | MTProto تلگرام (tg://proxy) — همهٔ صفحات API | `mtproto_collector.py → fetch_proxybolt()` |
 | [publicvpnlist.com](https://publicvpnlist.com/) | HTTP / SOCKS4 / SOCKS5 — خروجی رسمی JSON سایت | `plain_proxy_collector.py` |
+| [publicvpnlist.com](https://publicvpnlist.com/) | VLESS / VMess / Trojan / Shadowsocks / Hysteria2 / TUIC — دانلودهای عمومی per-server هر پروتکل | `collector.py → fetch_publicvpnlist_datasets()` |
 
-> نکته: دیتاست‌های VPN در سطح سرور publicvpnlist (OpenVPN، VLESS، Trojan، VMess، Shadowsocks، Hysteria2، TUIC، WireGuard، IKEv2) پشت کلید ۲۴ساعتهٔ reCAPTCHA هستند و دریافت خودکار ندارند؛ فقط خروجی‌های رایگان پروکسی آن سایت اتومات شده‌اند.
+> نکته: خروجی‌های «دسته‌جمعی» (Bulk) publicvpnlist و API آن پشت کلید ۲۴ساعتهٔ reCAPTCHA هستند و دریافت خودکار ندارند؛ اما کالکتور از مسیر رایگان استفاده می‌کند: صفحهٔ عمومی هر پروتکل (`/vless/`، `/vmess/`، …) لینک دانلود per-server هر سرور را دارد و همان‌ها بدون کلید به‌صورت URI متنی دانلود و به پایپ‌لاین (dedupe + نام‌گذاری GeoIP + چک زنده‌بودن) اضافه می‌شوند.
 
 ## ⏰ زمان‌بندی | Automation
 
