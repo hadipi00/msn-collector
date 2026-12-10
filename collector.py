@@ -886,44 +886,61 @@ def _save_pings(pings_new):
         print(f"[x] pings.json write failed: {type(e).__name__}: {e}")
 
 
-PVL_PROTOS = ("vless", "vmess", "trojan", "shadowsocks", "hysteria2")
-PVL_EXPORT = ("https://publicvpnlist.com/exports/protocol.php"
-              "?protocol={proto}&format=json")
+PVL_PROTOS = ("vless", "vmess", "trojan", "shadowsocks", "hysteria2", "tuic")
+PVL_SITE = "https://publicvpnlist.com"
+# each public listing page (/vless/, /vmess/, ...) embeds per-server download
+# links:  <a href=".../protocols/download.php?protocol=vless&id=<64hex>">
+# those per-server downloads are FREE plain-text config URIs, while the bulk
+# API/exports (exports/protocol.php, api/v1) stay behind a reCAPTCHA 24-hour
+# key (HTTP 401 access_required) — the bulk path is not automatable, this one is.
+PVL_LIST_RE = re.compile(
+    r'href="(?:https://publicvpnlist\.com)?'
+    r'/protocols/download\.php\?protocol=([a-z0-9]+)&amp;id=([0-9a-f]{40,64})"')
+PVL_URI_RE = re.compile(r'(?:ss|ssr|vless|vmess|trojan|hysteria2|hy2|tuic)://[^\s<>"\']+')
+
+
+def _pvl_get(url):
+    req = urllib.request.Request(
+        url, headers={"User-Agent": UA,
+                      "Accept": "text/html, text/plain, */*"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
 
 
 def fetch_publicvpnlist_datasets():
-    """publicvpnlist.com VPN-config datasets (VLESS/VMess/Trojan/SS/Hy2).
-    Since 2026-09-18 the site gates these behind a free 24-hour key obtained
-    through a reCAPTCHA, so unattended access is normally impossible (HTTP
-    401 access_required). This tries the direct export endpoints every run —
-    if access ever opens (or a key is exported via PVL_ACCESS_KEY), the URIs
-    join the normal pipeline: dedupe + GeoIP naming + alive-check."""
-    uris = []
-    headers = {"User-Agent": UA, "Accept": "application/json"}
-    key = os.environ.get("PVL_ACCESS_KEY", "").strip()
-    if key:
-        headers["Authorization"] = f"Bearer {key}"
+    """publicvpnlist.com public per-server config downloads
+    (VLESS/VMess/Trojan/Shadowsocks/Hysteria2/TUIC).
+    Fetches each protocol listing page, collects the free per-server
+    download.php links, downloads every config URI and hands them to the
+    normal pipeline: dedupe + GeoIP naming + alive-check."""
+    uris, seen = [], set()
     for proto in PVL_PROTOS:
         try:
-            req = urllib.request.Request(
-                PVL_EXPORT.format(proto=proto), headers=headers)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                data = json.loads(r.read().decode("utf-8", "replace"))
+            page = _pvl_get(f"{PVL_SITE}/{proto}/")
         except Exception as e:
-            print(f"[i] publicvpnlist {proto} dataset unavailable "
-                  f"({type(e).__name__} {getattr(e, 'code', '')})")
+            print(f"[i] publicvpnlist {proto} listing unavailable "
+                  f"({type(e).__name__}: {e})")
             continue
+        pairs = []
+        for m in PVL_LIST_RE.finditer(page):
+            pr, cid = m.group(1).lower(), m.group(2)
+            if (pr, cid) not in pairs:
+                pairs.append((pr, cid))
         n0 = len(uris)
-        recs = (data.get("records") or data.get("servers")
-                or data.get("proxies") or [])
-        for rec in recs:
-            if not isinstance(rec, dict):
+        for pr, cid in pairs:
+            try:
+                txt = _pvl_get(f"{PVL_SITE}/protocols/download.php"
+                               f"?protocol={pr}&id={cid}").strip()
+            except Exception:
                 continue
-            u = (rec.get("uri") or rec.get("link") or rec.get("config")
-                 or rec.get("v2rayng_url") or "")
-            if isinstance(u, str) and u.startswith(proto + "://"):
-                uris.append(u)
-        print(f"[+] publicvpnlist {proto}: {len(uris) - n0} configs")
+            m = PVL_URI_RE.search(txt)
+            if m:
+                u = m.group(0).rstrip("),.;]")
+                if u not in seen:
+                    seen.add(u)
+                    uris.append(u)
+        print(f"[+] publicvpnlist {proto}: {len(uris) - n0} configs "
+              f"({len(pairs)} listed)")
     return uris
 
 
@@ -1098,15 +1115,15 @@ def main():
         items.extend(got)
     uniq_all = dedupe(items)
     dups_removed = len(items) - len(uniq_all)
-    pvl = fetch_publicvpnlist_datasets()     # gated today (401) — skips silently
+    pvl = fetch_publicvpnlist_datasets()     # free per-server config downloads
     if pvl:
         pvl_got = dedupe(extract_from_text("\n".join(pvl)))
         items.extend(pvl_got)
-        per_source["https://publicvpnlist.com/exports/"] = pvl_got
-        source_stats["https://publicvpnlist.com/exports/"] = {"total": len(pvl_got)}
+        per_source["https://publicvpnlist.com/"] = pvl_got
+        source_stats["https://publicvpnlist.com/"] = {"total": len(pvl_got)}
         uniq_all = dedupe(items)
         dups_removed = len(items) - len(uniq_all)
-        print(f"[+] publicvpnlist datasets: {len(pvl)} raw, {len(pvl_got)} unique")
+        print(f"[+] publicvpnlist: {len(pvl)} raw, {len(pvl_got)} unique")
     uniq = uniq_all[:MAX_TEST]
     print(f"[i] sources ok/failed: {ok}/{fail} | raw configs: {len(items)} | "
           f"duplicates removed: {dups_removed} | unique: {len(uniq)}")
