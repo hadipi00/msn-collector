@@ -121,6 +121,7 @@ All configs are auto-renamed with the server's country flag + ISO code: `@mehdis
 | `openvpn.json` | متادیتای کانفیگ‌های OpenVPN (کشور/سرور/پورت/تاریخ) |
 | `openvpn.zip` + `openvpn/<name>.ovpn` | بستهٔ واحد همهٔ .ovpn ها + تک‌فایل‌ها برای دانلود جدا — نام‌گذاری mehdisedighinasab-COUNTRY-N-TCP/UDP-PORT |
 | `pings.json` | پینگ (ms) هر سرور زندهٔ همهٔ پروتکل‌ها به صورت `host:port` — سایت همین را به‌عنوان برچسب پینگ نمایش می‌دهد |
+| `quality.json` | خروجی موتور ارزیابی (`benchmark.py`): امتیاز ۰-۱۰۰ هر سرور بر پایهٔ پینگ×۳ + جیتر + پایداری + سرعت دانلود (دانلود واقعی از داخل پراکسی‌های HTTP/SOCKS5 و پهنای‌باند اعلامی VPN Gate برای OpenVPN) + کشور GeoIP و رتبهٔ هر پروتکل — سایت همین را برای رتبه‌بندی و فیلترها استفاده می‌کند |
 | `stats.json` | آمار آخرین اجرای V2Ray |
 | `mtproto_stats.json` | آمار آخرین اجرای MTProto/WireGuard |
 | `plain_stats.json` | آمار آخرین اجرای کالکتور پروکسی‌های ساده |
@@ -145,6 +146,9 @@ bash run.sh                     # هر چهار + پوش | all four + push
 | [proxybolt.link](https://proxybolt.link/) | MTProto تلگرام (tg://proxy) — همهٔ صفحات API | `mtproto_collector.py → fetch_proxybolt()` |
 | [publicvpnlist.com](https://publicvpnlist.com/) | HTTP / SOCKS4 / SOCKS5 — خروجی رسمی JSON سایت | `plain_proxy_collector.py` |
 | [publicvpnlist.com](https://publicvpnlist.com/) | VLESS / VMess / Trojan / Shadowsocks / Hysteria2 / TUIC — دانلودهای عمومی per-server هر پروتکل | `collector.py → fetch_publicvpnlist_datasets()` |
+| [vpngate.net](https://www.vpngate.net/) | OpenVPN — API رسمی VPN Gate (دانشگاه تسوکوبا) + سه mirror زنده؛ با پینگ/پهنای‌باند اندازه‌گیری‌شدهٔ خود سایت و حساب عمومی vpn/vpn داخل هر فایل | `openvpn_collector.py → vpngate_collect()` |
+
+> موتور ارزیابی: بعد از هر چرخه، `benchmark.py` برای هر `host:port` منتشرشده ۳ بار TCP-connect می‌زند (پینگ/جیتر/نرخ خطا)، از داخل پراکسی‌های HTTP/SOCKS5 دانلود واقعی می‌گیرد، سرعت OpenVPNها را از متادیتای VPN Gate برمی‌دارد و کشور را با GeoIP تعیین می‌کند؛ فرمول امتیاز وزنی است و مؤلفه‌های ناموجود بازوزن‌دهی می‌شوند: `امتیاز = ۱۰۰ × Σ(۰٫۴۰×پینگ + ۰٫۲۰×جیتر + ۰٫۱۵×سرعت + ۰٫۲۵×پایداری)`.
 
 > نکته: خروجی‌های «دسته‌جمعی» (Bulk) publicvpnlist و API آن پشت کلید ۲۴ساعتهٔ reCAPTCHA هستند و دریافت خودکار ندارند؛ اما کالکتور از مسیر رایگان استفاده می‌کند: صفحهٔ عمومی هر پروتکل (`/vless/`، `/vmess/`، …) لینک دانلود per-server هر سرور را دارد و همان‌ها بدون کلید به‌صورت URI متنی دانلود و به پایپ‌لاین (dedupe + نام‌گذاری GeoIP + چک زنده‌بودن) اضافه می‌شوند.
 
