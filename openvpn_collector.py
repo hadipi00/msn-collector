@@ -29,6 +29,8 @@ Pure Python 3 stdlib + optional Telethon (only when MTProto creds are set).
 Never imports collector.py / mtproto_collector.py — fully isolated.
 """
 import asyncio
+import base64
+import csv
 import hashlib
 import html as html_mod
 import json
@@ -460,6 +462,86 @@ def inject_inline_creds(text, user, pw):
     return text.rstrip() + "\n" + block + "\n"
 
 
+# ------------------------------------------------------------------ VPN Gate
+
+# official aggregate API first, then live GitHub mirrors (the official host
+# serves a JS interstitial to some datacenter IPs — mirrors carry the same CSV)
+VPNGATE_CSV_URLS = (
+    "http://www.vpngate.net/api/iphone/",
+    "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
+    "https://raw.githubusercontent.com/douyuyin123-bit/vpngate-us-mirror/main/vpngate-us.csv",
+    "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone",
+)
+# each base64 payload is ONE complete .ovpn document (SoftEther layout:
+# comments -> proto/remote -> client ...); a trailing `*list_end` CSV line is
+# already filtered by the column-count check below
+
+
+def vpngate_fetch_csv():
+    """Aggregate CSV text from the official API or the first working mirror."""
+    last_err = ""
+    for url in VPNGATE_CSV_URLS:
+        try:
+            txt = http_get(url, timeout=45)
+            head = txt.splitlines()[1][:20] if "\n" in txt else ""
+            if txt.startswith("*vpn_servers") or head.lstrip("#").startswith("HostName"):
+                print(f"[+] vpngate CSV via {url.split('/')[2]} ({len(txt)//1024} KB)")
+                return txt
+            last_err = "unexpected payload"
+        except Exception as e:
+            last_err = f"{type(e).__name__}: {e}"
+        print(f"[i] vpngate source failed: {url.split('/')[2]} ({last_err})")
+    return ""
+
+
+def vpngate_collect(state, col, run_meta):
+    """VPN Gate (vpngate.net, Univ. of Tsukuba) aggregate CSV.
+    Each row: server metadata (score, ping, measured speed, country) plus the
+    full .ovpn config (base64).  VPN Gate servers use the public account
+    vpn/vpn — credentials are embedded so every file works standalone."""
+    src_info = {"name": "vpngate.net", "type": "api", "status": "ok",
+                "servers": 0, "configs_collected": 0, "error": ""}
+    try:
+        raw = vpngate_fetch_csv()
+        if not raw:
+            raise RuntimeError("all vpngate sources failed (no CSV)")
+        lines = raw.replace("\r\n", "\n").replace("\r", "\n").splitlines()
+        rows = [r for r in csv.reader(lines[2:]) if len(r) >= 15]
+        src_info["servers"] = len(rows)
+        n_docs = 0
+        for r in rows:
+            cc = r[6].strip()[:2]
+            ping_ms = int(r[3]) if r[3].strip().isdigit() else None
+            speed_bps = int(r[4]) if r[4].strip().isdigit() else 0
+            speed_mbps = round(speed_bps / 125000.0, 2) if speed_bps > 0 else None
+            b64 = r[14].strip()
+            if not b64:
+                continue
+            try:
+                text = base64.b64decode(b64).decode("utf-8", "replace")
+            except Exception:
+                continue
+            text = text.replace("\r\n", "\n").replace("\r", "\n").strip()
+            if not CLIENT_RE.search(text):
+                continue
+            doc = inject_inline_creds(text, "vpn", "vpn")
+            col.add(doc, "vpngate.net", now_utc(),
+                    meta={"cc": cc, "ping_ms": ping_ms,
+                          "speed_mbps": speed_mbps})
+            n_docs += 1
+        src_info["configs_collected"] = col.stats["by_source"].get(
+            "vpngate.net", {}).get("added", 0)
+        src_info["docs"] = n_docs
+        print(f"[+] VPN Gate: {len(rows)} servers, "
+              f"{src_info['configs_collected']} new configs "
+              f"(+{col.stats['by_source'].get('vpngate.net', {}).get('duplicate', 0)} duplicates)")
+    except Exception as e:
+        src_info["status"] = "unavailable"
+        src_info["error"] = f"{type(e).__name__}: {e}"
+        print(f"[x] VPN Gate: {src_info['error']}")
+    run_meta["sources"].append(src_info)
+
+
 # ------------------------------------------------------------- validation
 
 def parse_ovpn(text):
@@ -540,8 +622,10 @@ class Collector:
                       "by_source": {}}
 
     def add(self, content, source, published_dt, vpnbook_id=None,
-            vpnbook_server=None, vpnbook_creds=None):
-        """Validate + dedupe + name + register one candidate config."""
+            vpnbook_server=None, vpnbook_creds=None, meta=None):
+        """Validate + dedupe + name + register one candidate config.
+        `meta` carries trusted per-server metadata from API sources (e.g.
+        VPN Gate CSV): cc, ping_ms, speed_mbps — skips GeoIP when present."""
         self.stats["raw"] += 1
         st = self.state
         text = content.replace("\r\n", "\n").strip() + "\n"
@@ -557,12 +641,16 @@ class Collector:
             self._bump(source, "duplicate")
             return "duplicate"
 
+        meta = meta or {}
         country = cfg.UNKNOWN_COUNTRY
         cc = ""
         flag = ""
         if vpnbook_server:                      # trusted metadata from VPNBook
             cc = vpnbook_server.get("cc", "")
             country = country_name(cc, fallback=vpnbook_server.get("country"))
+        elif meta.get("cc"):                    # trusted metadata from the API source
+            cc = str(meta["cc"]).upper()[:2]
+            country = country_name(cc)
         else:
             ip = geoip.resolve(info["server"]) if info["server"] else None
             cc = (geoip.country(ip) or "") if ip else ""
@@ -598,6 +686,8 @@ class Collector:
             "status": "new" if status == "valid_structure" else status,
             "config": text,
             "vpnbook_id": vpnbook_id or "",
+            "ping_ms": meta.get("ping_ms"),
+            "speed_mbps": meta.get("speed_mbps"),
         }
         reg[sha] = out
         self.stats["added"] += 1
@@ -804,7 +894,9 @@ def write_outputs(state, creds, run_meta):
             [{"id": e["id"], "filename": e["filename"], "country": e["country"],
               "country_code": e["country_code"], "flag": e["flag"],
               "port": e["port"], "transport": e["transport"],
-              "server": e["server"], "collected_at": e["collected_at"]}
+              "server": e["server"], "collected_at": e["collected_at"],
+              **(dict((k, e[k]) for k in ("ping_ms", "speed_mbps")
+                      if e.get(k) is not None))}
              for e in active.values()],
             key=lambda e: (e["country"], e["filename"])),
     }
@@ -950,6 +1042,15 @@ def main():
                                     "status": "unavailable",
                                     "error": f"{type(e).__name__}: {e}"})
         print(f"[x] VPNBook block failed: {e}")
+
+    # ---------------- 1b) VPN Gate (vpngate.net) ----------------
+    try:
+        vpngate_collect(state, col, run_meta)
+    except Exception as e:
+        run_meta["sources"].append({"name": "vpngate.net", "type": "api",
+                                    "status": "unavailable",
+                                    "error": f"{type(e).__name__}: {e}"})
+        print(f"[x] VPN Gate block failed: {e}")
 
     # ---------------- 2) Telegram channels ----------------
     channels = load_channels()

@@ -46,6 +46,12 @@ jobs:
         continue-on-error: true
         run: timeout 12m python -u openvpn_collector.py
 
+      # scores every published host:port (ping ×3 + jitter + real download
+      # through HTTP/SOCKS5 + VPN Gate bandwidth + GeoIP) → quality.json
+      - name: Run benchmark engine (ping/jitter/speed/location → score)
+        continue-on-error: true
+        run: timeout 12m python -u benchmark.py
+
       - name: Commit and push
         run: |
           git config user.name "msn-bot"

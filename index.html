@@ -174,6 +174,49 @@ section{padding:clamp(2.6rem,6vw,4.2rem) 0}
 .gcard p{color:var(--tx2);font-size:.83rem}
 .gcard code{direction:ltr;display:inline-block;background:rgba(0,0,0,.4);border:1px solid var(--line);border-radius:7px;padding:.1rem .45rem;font-size:.78rem;color:#ff8ab5;font-family:ui-monospace,monospace}
 
+/* ===== protocol gate ===== */
+.gate-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:.9rem}
+.gcard2{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:1.15rem 1.2rem;cursor:pointer;transition:.25s;overflow:hidden;text-align:right}
+.gcard2::before{content:'';position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:var(--pc);opacity:.85}
+.gcard2:hover{border-color:var(--line2);transform:translateY(-4px);background:var(--glass2)}
+.gcard2 .top{display:flex;align-items:center;gap:.6rem;margin-bottom:.55rem}
+.gcard2 .ic{width:34px;height:34px;border-radius:10px;background:var(--pc);display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 4px 14px -4px var(--pc);flex-shrink:0}
+.gcard2 .nm{font-weight:800;font-size:.98rem}
+.gcard2 .cnt{font-size:.74rem;color:var(--tx3)}
+.gcard2 .stats{display:flex;gap:.4rem;flex-wrap:wrap}
+.qchip{display:inline-flex;align-items:center;gap:.3rem;font-size:.68rem;font-weight:700;padding:.16rem .5rem;border-radius:7px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx2);white-space:nowrap}
+.qchip b{color:var(--tx);font-weight:800}
+.qchip.qg{color:#6ee7b7;border-color:rgba(52,211,153,.35);background:rgba(52,211,153,.08)}
+.qchip.qy{color:#fcd34d;border-color:rgba(251,191,36,.35);background:rgba(251,191,36,.08)}
+.qchip.qr{color:#fca5a5;border-color:rgba(248,113,113,.35);background:rgba(248,113,113,.08)}
+.score{display:inline-grid;place-items:center;width:2.15rem;height:2.15rem;border-radius:50%;font-weight:900;font-size:.86rem;color:#04150a;background:conic-gradient(#10b981 var(--v,80%),rgba(255,255,255,.09) 0);position:relative}
+.score::after{content:'';position:absolute;inset:3px;border-radius:50%;background:#0d1522}
+.score b{position:relative;z-index:1}
+.score.s90{background:conic-gradient(#34d399 var(--v),rgba(255,255,255,.09) 0)}
+.score.s70{background:conic-gradient(#a3e635 var(--v),rgba(255,255,255,.09) 0)}
+.score.s50{background:conic-gradient(#fbbf24 var(--v),rgba(255,255,255,.09) 0)}
+.score.s30{background:conic-gradient(#fb7185 var(--v),rgba(255,255,255,.09) 0)}
+.score.s10{background:conic-gradient(#64748b var(--v),rgba(255,255,255,.09) 0)}
+.gcard2 .row2{display:flex;align-items:center;justify-content:space-between;gap:.4rem;margin-top:.35rem}
+
+/* ===== explorer head + filters ===== */
+.crumb{display:flex;align-items:center;gap:.7rem;padding:.85rem .95rem;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.crumb .back{display:inline-flex;align-items:center;gap:.4rem;background:var(--glass2);border:1px solid var(--line2);color:var(--tx);border-radius:10px;padding:.4rem .85rem;font-size:.8rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s}
+.crumb .back:hover{transform:translateX(2px);color:var(--cy)}
+.crumb .pname{font-weight:900;font-size:1rem;display:inline-flex;align-items:center;gap:.5rem}
+.crumb .pdot{width:9px;height:9px;border-radius:50%;background:var(--pc);box-shadow:0 0 10px var(--pc)}
+.crumb .sp{flex:1}
+.filters{display:flex;gap:.5rem;align-items:center;padding:.85rem .95rem;border-bottom:1px solid var(--line);flex-wrap:wrap;background:rgba(0,0,0,.18)}
+.fsel{background:rgba(255,255,255,.045);border:1px solid var(--line2);color:var(--tx);border-radius:10px;padding:.42rem .6rem;font-size:.78rem;font-family:inherit;cursor:pointer;max-width:170px}
+.fsel:focus{outline:1px solid var(--cy)}
+.fsel option{background:#0d1522;color:var(--tx)}
+.fsel.on{border-color:var(--cy);color:var(--cy)}
+@media(max-width:640px){.fsel{max-width:48%;flex:1 1 45%}}
+.row{flex-wrap:wrap}
+.row .qset{display:flex;gap:.3rem;flex-wrap:wrap;align-items:center}
+.row .btns{margin-inline-start:auto}
+@media(max-width:760px){.row .btns{margin-inline-start:0}}
+
 /* ===== footer ===== */
 footer{border-top:1px solid var(--line);padding:2rem 0 3rem;text-align:center;color:var(--tx3);font-size:.82rem}
 footer .frow{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:.8rem}
@@ -245,17 +288,34 @@ footer .heart{color:var(--pk)}
 <section id="proto" class="reveal">
   <div class="sec-head">
     <div class="kick">EXPLORER</div>
-    <h2>مرور تک‌تک پروتکل‌ها</h2>
-    <p>هر پروتکل را باز کنید، جستجو کنید، تک‌تک کانفیگ‌ها را کپی کنید یا کل فایل را دانلود بگیرید.</p>
+    <h2>مرور پروتکل‌ها</h2>
+    <p>اول پروتکل را انتخاب کنید؛ لیست همان پروتکل با فیلترهای کشور، پورت، ترنسپورت و سکیوریتی، رتبه‌بندی کیفیت (پینگ، جیتر، سرعت) و جستجو باز می‌شود.</p>
   </div>
-  <div class="explorer">
-    <div class="tabs" id="tabs"></div>
-    <div class="toolbar">
+  <div class="gate-grid" id="gate"></div>
+
+  <div class="explorer" id="explorer" style="display:none">
+    <div class="crumb">
+      <button class="back" id="backBtn" type="button"><i class="fa-solid fa-arrow-right"></i> همهٔ پروتکل‌ها</button>
+      <span class="pname"><span class="pdot" id="pDot"></span><span id="pTitle">—</span></span>
+      <span class="sp"></span>
+      <div class="tinfo">نمایش <b id="shown">۰</b> از <b id="curTotal">—</b></div>
+    </div>
+    <div class="filters">
+      <select class="fsel" id="fCountry"><option value="">🌍 همهٔ کشورها</option></select>
+      <select class="fsel" id="fPort"><option value="">🔌 همهٔ پورت‌ها</option></select>
+      <select class="fsel" id="fTr"><option value="">🔗 همهٔ ترنسپورت‌ها</option></select>
+      <select class="fsel" id="fSec"><option value="">🛡 همهٔ سکیوریتی‌ها</option></select>
+      <select class="fsel" id="fSort">
+        <option value="score">🏅 مرتب‌سازی: امتیاز کیفیت</option>
+        <option value="ping">پینگ — کمترین</option>
+        <option value="jitter">جیتر — کمترین</option>
+        <option value="speed">سرعت — بیشترین</option>
+        <option value="default">ترتیب فایل</option>
+      </select>
       <div class="search">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input id="q" type="search" placeholder="جستجو در کانفیگ‌ها… (IP، کشور، پورت)">
+        <input id="q" type="search" placeholder="جستجو… (IP، کشور، پورت، اسم)">
       </div>
-      <div class="tinfo">نمایش <b id="shown">۰</b> از <b id="curTotal">—</b></div>
       <button class="act copy" id="copyAll" type="button" style="flex:0"><i class="fa-solid fa-copy"></i> کپی همه</button>
       <a class="act dl" id="dlCur" href="#" download style="flex:0"><i class="fa-solid fa-download"></i> فایل</a>
     </div>
@@ -346,7 +406,7 @@ const SUBS = [
 ];
 const FA_COUNTRY = {CA:'کانادا',US:'آمریکا',DE:'آلمان',NL:'هلند',GB:'انگلیس',RU:'روسیه',SG:'سنگاپور',IR:'ایران',FR:'فرانسه',SE:'سوئد',HK:'هنگ‌کنگ',FI:'فنلاند',BZ:'بلیز',JP:'ژاپن',CR:'کاستاریکا',PL:'لهستان',TR:'ترکیه',CY:'قبرس',SC:'سیشل',KZ:'قزاقستان',ES:'اسپانیا',IT:'ایتالیا',KR:'کره',AT:'اتریش',EE:'استونی',IN:'هند',AU:'استرالیا',UA:'اوکراین',CH:'سوئیس',CN:'چین',BR:'برزیل',MX:'مکزیک',RO:'رومانی',LT:'لتونی',LV:'لتونی',BG:'بلغارستان',CZ:'چک',PT:'پرتغال',IE:'ایرلند',IL:'اسرائیل',AE:'امارات',SA:'عربستان',NO:'نروژ',DK:'دانمارک',IS:'ایسلند',MD:'مولداوی',RS:'صربستان',HU:'مجارستان',GR:'یونان',CL:'شیلی',AR:'آرژانتین',CO:'کلمبیا',ZA:'آفریقای جنوبی',NZ:'نیوزیلند',TW:'تایوان',VN:'ویتنام',TH:'تایلند',MY:'مالزی',ID:'اندونزی',PH:'فیلیپین',IQ:'عراق',GE:'گرجستان',AM:'ارمنستان',AZ:'آذربایجان',BY:'بلاروس',SK:'اسلواکی',SI:'اسلوونی',HR:'کرواتی',BA:'بوسنی',AL:'آلبانی',MK:'مقدونیه',MT:'مالت',LU:'لوکزامبورگ',BE:'بلژیک',MO:'ماکائو',PA:'پاناما',PE:'پرو',UY:'اروگوئه',EC:'اکوادور'};
 const flagOf = c => c && /^[A-Za-z]{2}$/.test(c) ? String.fromCodePoint(...[...c.toUpperCase()].map(x=>0x1F1E6+x.charCodeAt(0)-65)) : '🌐';
-const cache = {}; let cur = P[0].id, shown = 0, CHUNK = 100, filtered = null;
+const cache = {}; let cur = P[0].id, shown = 0, CHUNK = 100, filtered = null, loadSeq = 0;
 const $ = s => document.querySelector(s);
 const faNum = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
 
@@ -404,6 +464,7 @@ function applyStats(){
   });
   renderCountries();
   renderOv();
+  renderGate();
 }
 
 function parseTs(s){ if(!s) return null; s = String(s).trim().replace(/^OpenVPN:\s*/,'').replace(' UTC','').replace(' +00:00',''); return new Date(s.replace(' ','T') + 'Z'); }
@@ -429,58 +490,201 @@ function renderSubs(){
 }
 function copyUrl(f){ copyTxt(location.origin + location.pathname.replace(/[^/]*$/,'') + f, 'لینک ساب کپی شد'); }
 
-/* ================= tabs & explorer ================= */
-function renderTabs(){
-  $('#tabs').innerHTML = P.map((p,i) => `<button class="tab${i===0?' on':''}" data-p="${p.id}" style="--pc:${p.color}">
-    <span class="tdot"></span>${p.name}<span class="tnum" data-num="${p.id}">—</span></button>`).join('');
-  document.querySelectorAll('.tab').forEach(t => t.onclick = () => pick(t.dataset.p));
+/* ================= quality (benchmark engine) ================= */
+let Q = {}, RANK = {};                 // quality.json → hosts / per-proto rank
+const GATE_ICON = {vless:'bolt', vmess:'shuffle', trojan:'shield-halved',
+  ss:'lock', ssr:'lock-open', tuic:'paper-plane', hysteria2:'rocket',
+  mtproto:'tower-broadcast', http:'globe', socks5:'route', socks4:'route'};
+
+function fragCC(line){
+  const frag = decodeURIComponent((line.split('#')[1] || line.split('@')[1] || '')).trim();
+  const m = frag.match(/([\u{1F1E6}-\u{1F1FF}]{2})|([A-Za-z]{2})\s*$/u);
+  if(!m) return '';
+  return m[1] ? String.fromCharCode(...[...m[1]].map(c => c.codePointAt(0) - 0x1F1E6 + 65))
+              : m[2].toUpperCase();
+}
+function qs(u){
+  const i = u.indexOf('?'); if(i < 0) return {};
+  const o = {};
+  u.slice(i + 1).split('#')[0].split('&').forEach(kv => {
+    const a = kv.split('=');
+    if(a[0]) o[a[0].toLowerCase()] = decodeURIComponent(a[1] || '');
+  });
+  return o;
+}
+function metaOf(line, p){
+  const hp = hostport(line);
+  const port = hp ? hp.slice(hp.lastIndexOf(':') + 1) : '';
+  let tr = '', sec = '';
+  try{
+    if(p.id === 'vmess'){
+      const o = JSON.parse(atob(line.slice(8).replace(/-/g,'+').replace(/_/g,'/')));
+      tr = (o.net || '').toLowerCase(); sec = o.tls ? 'tls' : '';
+    } else if(p.src === 'v2ray'){
+      const q = qs(line);
+      tr = (q.type || '').toLowerCase(); sec = (q.security || '').toLowerCase();
+      if(sec === 'none') sec = '';
+    } else if(p.src === 'mtproto'){ tr = 'tg'; }
+    else if(p.src === 'plain'){ tr = p.id; }
+  }catch(e){}
+  return {hp, port, tr, sec};
+}
+function countryOf(x){
+  if(x.m.hp && Q[x.m.hp] && Q[x.m.hp].c) return Q[x.m.hp].c;
+  return fragCC(x.l);
 }
 
-function pick(id){
-  cur = id;
-  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.p === id));
+/* ================= protocol gate ================= */
+function protoCount(id){
   const p = P.find(x => x.id === id);
+  return p.src === 'v2ray' ? (S.protocols || {})[p.id]
+       : p.src === 'mtproto' ? (MT.alive_proxies || 0)
+       : ((PL.kinds || {})[p.id] || 0);
+}
+function rankStats(id){
+  const rl = RANK[id] || [];
+  if(!rl.length) return {};
+  return {avg: Math.round(rl.reduce((a,hp) => a + ((Q[hp] || {}).p || 0), 0) / rl.length),
+          best: (Q[rl[0]] || {}).sc, n: rl.length};
+}
+function renderGate(){
+  const card = (id, name, icon, color, n, st) => `
+    <div class="gcard2" style="--pc:${color}" data-g="${id}">
+      <div class="top"><span class="ic" style="background:${color}"><i class="fa-solid fa-${icon}"></i></span>
+        <div><div class="nm">${name}</div><div class="cnt">${n != null ? faNum(n) + ' کانفیگ زنده' : '—'}</div></div></div>
+      <div class="row2"><div class="stats">
+        ${st.avg != null ? `<span class="qchip"><i class="fa-solid fa-gauge-high"></i> پینگ میانگین <b>${faNum(st.avg)}ms</b></span>` : ''}
+        ${st.best != null ? `<span class="qchip q${st.best >= 70 ? 'g' : st.best >= 50 ? 'y' : 'r'}">برترین امتیاز <b>${faNum(st.best)}</b></span>` : ''}
+      </div><span class="qchip"><i class="fa-solid fa-arrow-left"></i></span></div>
+    </div>`;
+  $('#gate').innerHTML = P.map(p => card(p.id, p.name, GATE_ICON[p.id] || 'globe',
+      p.color, protoCount(p.id), rankStats(p.id)).replace('data-g', 'data-g'))
+    .join('')
+    + card('openvpn', 'OpenVPN', 'box-archive', '#f59e0b', OV.total || 0,
+           rankStats('openvpn')).replace('data-g="openvpn"',
+           `data-g="openvpn" title="بخش OpenVPN — شامل سرورهای VPN Gate"`);
+  document.querySelectorAll('.gcard2').forEach(c => c.onclick = () => {
+    c.dataset.g === 'openvpn' ? (location.hash = '#ovpn')
+                              : openProto(c.dataset.g, true);
+  });
+}
+function showGate(){
+  cur = null;
+  $('#explorer').style.display = 'none';
+  $('#gate').style.display = '';
+  if(location.hash && location.hash !== '#proto') history.replaceState(null, '', '#proto');
+  renderGate();
+}
+
+/* ================= explorer ================= */
+function openProto(id, scroll){
+  cur = id;
+  const p = P.find(x => x.id === id);
+  $('#gate').style.display = 'none';
+  $('#explorer').style.display = '';
+  $('#pTitle').textContent = p.name;
+  $('#pDot').style.background = p.color;
+  $('#pDot').style.boxShadow = '0 0 10px ' + p.color;
   $('#dlCur').href = p.file; $('#dlCur').download = p.file;
   $('#q').value = '';
+  ['fCountry','fPort','fTr','fSec'].forEach(x => $('#'+x).value = '');
+  $('#fSort').value = 'score';
+  ['#fCountry','#fPort','#fTr','#fSec'].forEach(s => $(s).classList.remove('on'));
+  history.replaceState(null, '', '#p=' + id);
   loadProto(p);
+  if(scroll) $('#proto').scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 
 async function loadProto(p){
   const rows = $('#rows');
+  const myCall = ++loadSeq;
   rows.innerHTML = '<div class="empty">در حال دریافت ' + p.name + '…</div>';
   try {
     if (!cache[p.id]) {
       const t = await tget(p.file);
       cache[p.id] = t ? t.split('\n').map(x => x.trim()).filter(Boolean) : [];
-      const el = document.querySelector('[data-num="'+p.id+'"]');
-      if (el) el.textContent = faNum(cache[p.id].length);
     }
-    showAll();
+    if (myCall !== loadSeq || cur !== p.id) return;   // a newer pick superseded this one
+    buildFilters(p);
+    if(pending){
+      const d = pending; pending = null;
+      $('#fCountry').value = d.c || ''; $('#fPort').value = d.pt || '';
+      $('#fTr').value = d.tr || ''; $('#fSec').value = d.sec || '';
+      $('#fSort').value = d.s || 'score'; $('#q').value = d.q || '';
+    }
+    applyFilter();
   } catch(e){ rows.innerHTML = '<div class="empty">⚠ دریافت فایل ' + p.file + ' ممکن نشد — بعداً دوباره امتحان کنید.</div>'; }
 }
 
+function fillSel(sel, pairs){
+  const el = $(sel), curv = el.value;
+  el.innerHTML = el.options[0].outerHTML + pairs.map(([v, label, n]) =>
+    `<option value="${v}">${label}${n != null ? ' (' + faNum(n) + ')' : ''}</option>`).join('');
+  el.value = curv || '';
+  el.classList.toggle('on', !!el.value);
+}
+function buildFilters(p){
+  const rows = cache[cur] || [];
+  const cc = {}, pt = {}, tr = {}, sec = {};
+  rows.forEach(l => {
+    const m = metaOf(l, p), c = countryOf({l, m});
+    if(c) cc[c] = (cc[c] || 0) + 1;
+    if(m.port) pt[m.port] = (pt[m.port] || 0) + 1;
+    if(m.tr) tr[m.tr] = (tr[m.tr] || 0) + 1;
+    if(m.sec) sec[m.sec] = (sec[m.sec] || 0) + 1;
+  });
+  const top = (o, n) => Object.entries(o).sort((a,b) => b[1]-a[1]).slice(0, n);
+  fillSel('#fCountry', top(cc, 99).map(([c, n]) => [c, (flagOf(c) + ' ' + (FA_COUNTRY[c] || c)), n]));
+  fillSel('#fPort', top(pt, 48).map(([v, n]) => [v, 'پورت ' + v, n]));
+  fillSel('#fTr', top(tr, 30).map(([v, n]) => [v, v.toUpperCase(), n]));
+  fillSel('#fSec', top(sec, 20).map(([v, n]) => [v, v.toUpperCase(), n]));
+}
+
 function applyFilter(){
-  const p = P.find(x => x.id === cur), q = $('#q').value.trim().toLowerCase(), all = cache[cur] || [];
-  filtered = q ? all.filter(l => l.toLowerCase().includes(q)) : all;
+  const p = P.find(x => x.id === cur);
+  const q = $('#q').value.trim().toLowerCase();
+  const fc = $('#fCountry').value, fp = $('#fPort').value;
+  const ftr = $('#fTr').value, fs = $('#fSec').value, sort = $('#fSort').value;
+  ['#fCountry','#fPort','#fTr','#fSec','#fSort'].forEach(s =>
+    $(s).classList.toggle('on', s !== '#fSort' && !!$(s).value && $(s).value !== 'score'));
+  let list = (cache[cur] || []).map(l => ({l, m: metaOf(l, p)}));
+  list = list.filter(x =>
+    (!q || x.l.toLowerCase().includes(q) || (x.m.hp || '').toLowerCase().includes(q))
+    && (!fc || countryOf(x) === fc)
+    && (!fp || x.m.port === fp)
+    && (!ftr || x.m.tr === ftr)
+    && (!fs || x.m.sec === fs));
+  if(sort !== 'default'){
+    const val = x => { const o = Q[x.m.hp]; if(!o) return null;
+      return sort === 'ping' ? o.p : sort === 'jitter' ? o.j
+           : sort === 'speed' ? (o.s || -1) : o.sc; };
+    list.sort((a, b) => {
+      const va = val(a), vb = val(b);
+      if(va == null && vb == null) return 0;
+      if(va == null) return 1;
+      if(vb == null) return -1;
+      return (sort === 'speed' || sort === 'score') ? vb - va : va - vb;
+    });
+  }
+  filtered = list;
   $('#curTotal').textContent = faNum(filtered.length);
   shown = 0;
   $('#rows').innerHTML = '';
   pushRows();
+  syncHash();
 }
 
 function pushRows(){
-  const p = P.find(x => x.id === cur), slice = filtered.slice(shown, shown + CHUNK);
-  const html = slice.map((l,i) => {
-    const frag = decodeURIComponent((l.split('#')[1] || l.split('@')[1] || '')).trim();
-    const m = frag.match(/([\u{1F1E6}-\u{1F1FF}]{2})|([A-Za-z]{2})\s*$/u);
-    const fl = m ? (m[1] || flagOf(m[2])) : '';
-    const isMt = p.src === 'mtproto';
+  const isMt = cur && P.find(x => x.id === cur).src === 'mtproto';
+  const slice = filtered.slice(shown, shown + CHUNK);
+  const html = slice.map((x, i) => {
+    const fl = flagOf(countryOf(x));
     return `<div class="row"><span class="idx">${faNum(shown+i+1)}</span>
-      <span class="flag">${fl}</span>
-      <span class="cfg" title="${l.replace(/"/g,'&quot;')}">${l.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span>
-      ${pingBadge(hostport(l))}
+      ${qScore(x)}<span class="flag">${fl}</span>
+      <span class="cfg" title="${x.l.replace(/"/g,'&quot;')}">${x.l.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span>
+      <span class="qset">${qChips(x)}</span>
       <span class="btns">
-        ${isMt ? `<a class="icb go" href="${l.replace(/&/g,'&amp;')}" title="اتصال در تلگرام"><i class="fa-solid fa-paper-plane"></i> اتصال</a>` : ''}
+        ${isMt ? `<a class="icb go" href="${x.l.replace(/&/g,'&amp;')}" title="اتصال در تلگرام"><i class="fa-solid fa-paper-plane"></i> اتصال</a>` : ''}
         <button class="icb" onclick="copyTxt(this.closest('.row').querySelector('.cfg').textContent,'کانفیگ کپی شد')"><i class="fa-solid fa-copy"></i> کپی</button>
       </span></div>`;
   }).join('');
@@ -490,7 +694,38 @@ function pushRows(){
   $('#more').style.display = shown < filtered.length ? '' : 'none';
 }
 
-function showAll(){ applyFilter(); }
+function qScore(x){
+  const o = x.m.hp && Q[x.m.hp];
+  if(!o) return '';
+  const t = o.sc >= 90 ? 's90' : o.sc >= 70 ? 's70' : o.sc >= 50 ? 's50' : o.sc >= 30 ? 's30' : 's10';
+  return `<span class="score ${t}" style="--v:${Math.min(100, o.sc)}%" title="امتیاز کیفیت"><b>${faNum(o.sc)}</b></span>`;
+}
+function qChips(x){
+  const o = x.m.hp && Q[x.m.hp];
+  let out = '';
+  if(o){
+    out += `<span class="qchip q${o.p < 150 ? 'g' : o.p < 500 ? 'y' : 'r'}"><i class="fa-solid fa-gauge-high"></i> ${faNum(o.p)}ms</span>`;
+    if(o.j != null) out += `<span class="qchip"><i class="fa-solid fa-wave-square"></i> ${faNum(o.j)}ms</span>`;
+    if(o.s) out += `<span class="qchip qg"><i class="fa-solid fa-download"></i> ${faNum(Math.round(o.s))}Mbps</span>`;
+  } else if(x.m.hp && PING[x.m.hp]){
+    const ms = PING[x.m.hp];
+    out += `<span class="qchip q${ms < 400 ? 'g' : ms < 1200 ? 'y' : 'r'}"><i class="fa-solid fa-gauge-high"></i> ${faNum(ms)}ms</span>`;
+  }
+  if(x.m.tr) out += `<span class="qchip"><i class="fa-solid fa-link"></i> ${x.m.tr.toUpperCase()}</span>`;
+  if(x.m.sec) out += `<span class="qchip qg"><i class="fa-solid fa-shield-halved"></i> ${x.m.sec.toUpperCase()}</span>`;
+  return out;
+}
+
+function syncHash(){
+  const pr = ['p=' + cur];
+  [['fCountry','c'],['fPort','pt'],['fTr','tr'],['fSec','sec'],['fSort','s']].forEach(([id, k]) => {
+    const v = $('#' + id).value;
+    if(v && !(id === 'fSort' && v === 'score')) pr.push(k + '=' + encodeURIComponent(v));
+  });
+  const qv = $('#q').value.trim();
+  if(qv) pr.push('q=' + encodeURIComponent(qv));
+  history.replaceState(null, '', '#' + pr.join('&'));
+}
 
 /* ================= openvpn ================= */
 function ovRenderList(list){
@@ -549,9 +784,27 @@ function renderCountries(){
 }
 
 /* ================= events ================= */
-$('#q').addEventListener('input', applyFilter);
+let qT;
+$('#q').addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(applyFilter, 220); });
 $('#more').onclick = pushRows;
-$('#copyAll').onclick = () => copyTxt((filtered || cache[cur] || []).join('\n'), 'همهٔ کانفیگ‌ها کپی شد (' + faNum((filtered||[]).length) + ')');
+['fCountry','fPort','fTr','fSec'].forEach(id => $('#'+id).addEventListener('change', applyFilter));
+$('#fSort').addEventListener('change', applyFilter);
+$('#backBtn').onclick = showGate;
+$('#copyAll').onclick = () => copyTxt((filtered || []).map(x => x.l).join('\n'), 'همهٔ کانفیگ‌ها کپی شد (' + faNum((filtered||[]).length) + ')');
+
+/* ================= hash routing ================= */
+let pending = null;
+function applyHash(){
+  const h = location.hash.slice(1);
+  if(!h || h === 'proto' || h.startsWith('subs') || h.startsWith('ovpn') ||
+     h.startsWith('stats') || h.startsWith('guide')){ showGate(); return; }
+  const pr = Object.fromEntries(h.split('&').map(kv => kv.split('=')));
+  if(pr.p && P.some(x => x.id === pr.p)){
+    pending = {c: pr.c, pt: pr.pt, tr: pr.tr, sec: pr.sec,
+               s: pr.s || 'score', q: pr.q ? decodeURIComponent(pr.q) : ''};
+    openProto(pr.p, false);
+  } else showGate();
+}
 
 /* ================= init ================= */
 let PING = {};
@@ -576,19 +829,21 @@ function pingBadge(hp){
   return `<span class="ping ${cls}">● ${faNum(ms)}ms</span>`;
 }
 (async function init(){
-  renderTabs();
   renderSubs();
-  pick(P[0].id);
+  showGate();
   const jobs = [
     jget('stats.json').then(d => { S = d; }).catch(()=>{}),
     jget('mtproto_stats.json').then(d => { MT = d; }).catch(()=>{}),
     jget('plain_stats.json').then(d => { PL = d; }).catch(()=>{}),
     jget('openvpn.json').then(d => { OV = d; }).catch(()=>{}),
     jget('pings.json').then(d => { PING = d; }).catch(()=>{}),
+    jget('quality.json').then(d => { Q = d.hosts || {}; RANK = d.rank || {}; }).catch(()=>{}),
   ];
   await Promise.all(jobs);
   applyStats();
   relUpd(); setInterval(relUpd, 30000);
+  applyHash();
+  window.addEventListener('hashchange', applyHash);
   if (!S.last_update && !MT.last_update) toast('⚠ داده‌ها هنوز آماده نیستند');
 })();
 </script>
