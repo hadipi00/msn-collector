@@ -2,20 +2,20 @@
   "project": "MSN Collector",
   "developer": "Mehdi Sedighinasab",
   "protocol": "OpenVPN",
-  "last_update": "2026-12-17T12:28:12+00:00",
-  "total": 801,
+  "last_update": "2026-12-17T13:07:00+00:00",
+  "total": 825,
   "countries": [
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "count": 320
-    },
     {
       "country": "South-Korea",
       "country_code": "KR",
       "flag": "🇰🇷",
-      "count": 314
+      "count": 332
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "count": 321
     },
     {
       "country": "Russia",
@@ -27,19 +27,19 @@
       "country": "United-States",
       "country_code": "US",
       "flag": "🇺🇸",
-      "count": 24
+      "count": 25
     },
     {
       "country": "Vietnam",
       "country_code": "VN",
       "flag": "🇻🇳",
-      "count": 17
+      "count": 18
     },
     {
       "country": "Thailand",
       "country_code": "TH",
       "flag": "🇹🇭",
-      "count": 12
+      "count": 11
     },
     {
       "country": "France",
@@ -51,7 +51,7 @@
       "country": "Canada",
       "country_code": "CA",
       "flag": "🇨🇦",
-      "count": 9
+      "count": 10
     },
     {
       "country": "United-Kingdom",
@@ -60,15 +60,15 @@
       "count": 8
     },
     {
-      "country": "Croatia",
-      "country_code": "HR",
-      "flag": "🇭🇷",
-      "count": 6
-    },
-    {
       "country": "Germany",
       "country_code": "DE",
       "flag": "🇩🇪",
+      "count": 7
+    },
+    {
+      "country": "Croatia",
+      "country_code": "HR",
+      "flag": "🇭🇷",
       "count": 6
     },
     {
@@ -94,6 +94,12 @@
       "country_code": "GE",
       "flag": "🇬🇪",
       "count": 2
+    },
+    {
+      "country": "Lithuania",
+      "country_code": "LT",
+      "flag": "🇱🇹",
+      "count": 1
     },
     {
       "country": "Mexico",
@@ -144,6 +150,12 @@
       "count": 1
     },
     {
+      "country": "United-Arab-Emirates",
+      "country_code": "AE",
+      "flag": "🇦🇪",
+      "count": 1
+    },
+    {
       "country": "Romania",
       "country_code": "RO",
       "flag": "🇷🇴",
@@ -156,9 +168,9 @@
       "count": 1
     },
     {
-      "country": "Lithuania",
-      "country_code": "LT",
-      "flag": "🇱🇹",
+      "country": "Ukraine",
+      "country_code": "UA",
+      "flag": "🇺🇦",
       "count": 1
     }
   ],
@@ -282,6 +294,19 @@
       "collected_at": "2026-12-16T02:26:28+00:00",
       "ping_ms": 21,
       "speed_mbps": 125.47
+    },
+    {
+      "id": "ovpn-fb8a31cfa861e922",
+      "filename": "mehdisedighinasab-Canada-13-TCP-1660.ovpn",
+      "country": "Canada",
+      "country_code": "CA",
+      "flag": "🇨🇦",
+      "port": 1660,
+      "transport": "TCP",
+      "server": "70.53.107.139",
+      "collected_at": "2026-12-16T02:26:28+00:00",
+      "ping_ms": 6,
+      "speed_mbps": 226.8
     },
     {
       "id": "ovpn-8bcc35e476790c1c",
@@ -592,6 +617,17 @@
       "collected_at": "2026-12-15T06:26:24+00:00"
     },
     {
+      "id": "ovpn-4864dd8e4dd55925",
+      "filename": "mehdisedighinasab-Germany-1-UDP-53.ovpn",
+      "country": "Germany",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "port": 53,
+      "transport": "UDP",
+      "server": "51.75.145.20",
+      "collected_at": "2026-12-15T06:26:23+00:00"
+    },
+    {
       "id": "ovpn-e277f3c2768e57ce",
       "filename": "mehdisedighinasab-Germany-2-TCP-443.ovpn",
       "country": "Germany",
@@ -729,19 +765,6 @@
       "speed_mbps": 4845.74
     },
     {
-      "id": "ovpn-4e2bc6f26b58d7ca",
-      "filename": "mehdisedighinasab-Japan-1103-TCP-1356.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1356,
-      "transport": "TCP",
-      "server": "60.151.222.133",
-      "collected_at": "2026-12-14T14:06:59+00:00",
-      "ping_ms": 13,
-      "speed_mbps": 2048.62
-    },
-    {
       "id": "ovpn-89ccce9379d61ad3",
       "filename": "mehdisedighinasab-Japan-1105-TCP-1855.ovpn",
       "country": "Japan",
@@ -755,6 +778,19 @@
       "speed_mbps": 1548.4
     },
     {
+      "id": "ovpn-5f84cf5949abffa4",
+      "filename": "mehdisedighinasab-Japan-1107-TCP-1751.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1751,
+      "transport": "TCP",
+      "server": "219.111.146.176",
+      "collected_at": "2026-12-14T16:25:40+00:00",
+      "ping_ms": 10,
+      "speed_mbps": 2116.27
+    },
+    {
       "id": "ovpn-90014ee2f54031c9",
       "filename": "mehdisedighinasab-Japan-1112-TCP-1731.ovpn",
       "country": "Japan",
@@ -766,19 +802,6 @@
       "collected_at": "2026-12-14T16:25:40+00:00",
       "ping_ms": 8,
       "speed_mbps": 741.38
-    },
-    {
-      "id": "ovpn-fc6470f17feac177",
-      "filename": "mehdisedighinasab-Japan-1115-TCP-1282.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1282,
-      "transport": "TCP",
-      "server": "180.147.73.184",
-      "collected_at": "2026-12-14T16:25:40+00:00",
-      "ping_ms": 2,
-      "speed_mbps": 719.06
     },
     {
       "id": "ovpn-daed6ef7d351ee55",
@@ -937,19 +960,6 @@
       "speed_mbps": 2368.6
     },
     {
-      "id": "ovpn-7cac75db0b51c0f7",
-      "filename": "mehdisedighinasab-Japan-1142-TCP-1839.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1839,
-      "transport": "TCP",
-      "server": "118.241.179.243",
-      "collected_at": "2026-12-14T20:27:00+00:00",
-      "ping_ms": 2,
-      "speed_mbps": 1238.37
-    },
-    {
       "id": "ovpn-adf4f886ac493515",
       "filename": "mehdisedighinasab-Japan-1145-TCP-1862.ovpn",
       "country": "Japan",
@@ -987,6 +997,19 @@
       "collected_at": "2026-12-14T22:25:40+00:00",
       "ping_ms": 7,
       "speed_mbps": 447.72
+    },
+    {
+      "id": "ovpn-ddeeac95403e57be",
+      "filename": "mehdisedighinasab-Japan-1156-TCP-1550.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1550,
+      "transport": "TCP",
+      "server": "180.221.41.153",
+      "collected_at": "2026-12-14T22:25:40+00:00",
+      "ping_ms": 34,
+      "speed_mbps": 1124.56
     },
     {
       "id": "ovpn-ecdf34625167481b",
@@ -1052,32 +1075,6 @@
       "collected_at": "2026-12-15T00:25:47+00:00",
       "ping_ms": 11,
       "speed_mbps": 281.04
-    },
-    {
-      "id": "ovpn-e600784f36f2c73c",
-      "filename": "mehdisedighinasab-Japan-1166-TCP-1966.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1966,
-      "transport": "TCP",
-      "server": "180.12.202.243",
-      "collected_at": "2026-12-15T00:25:47+00:00",
-      "ping_ms": 14,
-      "speed_mbps": 775.16
-    },
-    {
-      "id": "ovpn-6ab9dfadbe197bf4",
-      "filename": "mehdisedighinasab-Japan-1169-TCP-1436.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1436,
-      "transport": "TCP",
-      "server": "210.134.203.207",
-      "collected_at": "2026-12-15T00:25:47+00:00",
-      "ping_ms": 6,
-      "speed_mbps": 159.84
     },
     {
       "id": "ovpn-d127334ff8d34918",
@@ -1210,19 +1207,6 @@
       "speed_mbps": 274.1
     },
     {
-      "id": "ovpn-663bc70acca44872",
-      "filename": "mehdisedighinasab-Japan-1189-TCP-1354.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1354,
-      "transport": "TCP",
-      "server": "121.103.81.209",
-      "collected_at": "2026-12-15T06:26:31+00:00",
-      "ping_ms": 2,
-      "speed_mbps": 19378.15
-    },
-    {
       "id": "ovpn-5c166d1a600bcece",
       "filename": "mehdisedighinasab-Japan-1198-TCP-1958.ovpn",
       "country": "Japan",
@@ -1247,19 +1231,6 @@
       "collected_at": "2026-12-15T08:26:31+00:00",
       "ping_ms": 6,
       "speed_mbps": 2186.38
-    },
-    {
-      "id": "ovpn-e7adf7fe30768ab3",
-      "filename": "mehdisedighinasab-Japan-1200-TCP-1202.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1202,
-      "transport": "TCP",
-      "server": "124.212.19.24",
-      "collected_at": "2026-12-15T08:26:31+00:00",
-      "ping_ms": 9,
-      "speed_mbps": 398.81
     },
     {
       "id": "ovpn-2f8609e8bf9e25fe",
@@ -1483,6 +1454,19 @@
       "speed_mbps": 4315.81
     },
     {
+      "id": "ovpn-b83863c8a474ea16",
+      "filename": "mehdisedighinasab-Japan-1241-TCP-1366.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1366,
+      "transport": "TCP",
+      "server": "210.250.96.123",
+      "collected_at": "2026-12-15T12:26:01+00:00",
+      "ping_ms": 17,
+      "speed_mbps": 3031.77
+    },
+    {
       "id": "ovpn-d7cc0fa72d36b294",
       "filename": "mehdisedighinasab-Japan-1242-TCP-1327.ovpn",
       "country": "Japan",
@@ -1561,19 +1545,6 @@
       "speed_mbps": 681.57
     },
     {
-      "id": "ovpn-5dda9a726a11979b",
-      "filename": "mehdisedighinasab-Japan-1255-TCP-1275.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1275,
-      "transport": "TCP",
-      "server": "27.94.23.211",
-      "collected_at": "2026-12-15T14:26:05+00:00",
-      "ping_ms": 4,
-      "speed_mbps": 6320.17
-    },
-    {
       "id": "ovpn-969fb6fc566c21b5",
       "filename": "mehdisedighinasab-Japan-1256-TCP-1954.ovpn",
       "country": "Japan",
@@ -1611,19 +1582,6 @@
       "collected_at": "2026-12-15T14:26:05+00:00",
       "ping_ms": 2,
       "speed_mbps": 7765.49
-    },
-    {
-      "id": "ovpn-a22149246a9e2f2e",
-      "filename": "mehdisedighinasab-Japan-1259-TCP-1780.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1780,
-      "transport": "TCP",
-      "server": "218.220.20.224",
-      "collected_at": "2026-12-15T14:26:05+00:00",
-      "ping_ms": 28,
-      "speed_mbps": 1286.25
     },
     {
       "id": "ovpn-f9eb1fbe9f888260",
@@ -2003,6 +1961,19 @@
       "speed_mbps": 2116.86
     },
     {
+      "id": "ovpn-89630db4f0a6cd72",
+      "filename": "mehdisedighinasab-Japan-1303-TCP-1529.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1529,
+      "transport": "TCP",
+      "server": "221.132.100.139",
+      "collected_at": "2026-12-15T20:27:13+00:00",
+      "ping_ms": 8,
+      "speed_mbps": 7568.85
+    },
+    {
       "id": "ovpn-d5181b00d7f08abc",
       "filename": "mehdisedighinasab-Japan-1305-TCP-1915.ovpn",
       "country": "Japan",
@@ -2014,6 +1985,19 @@
       "collected_at": "2026-12-15T20:27:13+00:00",
       "ping_ms": 27,
       "speed_mbps": 418.2
+    },
+    {
+      "id": "ovpn-32c15708f16a13fc",
+      "filename": "mehdisedighinasab-Japan-1307-TCP-1648.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1648,
+      "transport": "TCP",
+      "server": "125.55.149.142",
+      "collected_at": "2026-12-15T20:27:13+00:00",
+      "ping_ms": 14,
+      "speed_mbps": 122.9
     },
     {
       "id": "ovpn-dcf7be23113d9edc",
@@ -2157,19 +2141,6 @@
       "collected_at": "2026-12-16T00:26:47+00:00",
       "ping_ms": 4,
       "speed_mbps": 5609.04
-    },
-    {
-      "id": "ovpn-be9c8836dd54b9cd",
-      "filename": "mehdisedighinasab-Japan-1329-TCP-1600.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1600,
-      "transport": "TCP",
-      "server": "58.70.204.24",
-      "collected_at": "2026-12-16T00:26:47+00:00",
-      "ping_ms": 3,
-      "speed_mbps": 4107.49
     },
     {
       "id": "ovpn-22ea54329132838e",
@@ -2471,6 +2442,19 @@
       "speed_mbps": 6680.21
     },
     {
+      "id": "ovpn-fed2758a7ffdc5a7",
+      "filename": "mehdisedighinasab-Japan-1359-TCP-1794.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1794,
+      "transport": "TCP",
+      "server": "116.70.145.97",
+      "collected_at": "2026-12-16T04:26:53+00:00",
+      "ping_ms": 29,
+      "speed_mbps": 214.12
+    },
+    {
       "id": "ovpn-916243340493baf3",
       "filename": "mehdisedighinasab-Japan-1360-TCP-1582.ovpn",
       "country": "Japan",
@@ -2601,19 +2585,6 @@
       "speed_mbps": 7293.98
     },
     {
-      "id": "ovpn-fe493d02fd443118",
-      "filename": "mehdisedighinasab-Japan-1383-TCP-1464.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1464,
-      "transport": "TCP",
-      "server": "126.200.189.14",
-      "collected_at": "2026-12-16T06:02:50+00:00",
-      "ping_ms": 5,
-      "speed_mbps": 3916.02
-    },
-    {
       "id": "ovpn-1e6afe6725827d61",
       "filename": "mehdisedighinasab-Japan-1386-TCP-443.ovpn",
       "country": "Japan",
@@ -2729,19 +2700,6 @@
       "collected_at": "2026-12-16T08:26:54+00:00",
       "ping_ms": 9,
       "speed_mbps": 1036.0
-    },
-    {
-      "id": "ovpn-fbf88e73743292b6",
-      "filename": "mehdisedighinasab-Japan-1397-TCP-1869.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1869,
-      "transport": "TCP",
-      "server": "14.3.82.64",
-      "collected_at": "2026-12-16T08:26:54+00:00",
-      "ping_ms": 6,
-      "speed_mbps": 776.98
     },
     {
       "id": "ovpn-33223568c4e287df",
@@ -3264,6 +3222,19 @@
       "speed_mbps": 686.01
     },
     {
+      "id": "ovpn-1fb882833621ee49",
+      "filename": "mehdisedighinasab-Japan-1474-TCP-1347.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1347,
+      "transport": "TCP",
+      "server": "126.47.127.8",
+      "collected_at": "2026-12-16T16:27:36+00:00",
+      "ping_ms": 4,
+      "speed_mbps": 3949.22
+    },
+    {
       "id": "ovpn-b9dae9ca9db9f186",
       "filename": "mehdisedighinasab-Japan-1475-TCP-1521.ovpn",
       "country": "Japan",
@@ -3314,6 +3285,19 @@
       "collected_at": "2026-12-16T16:27:36+00:00",
       "ping_ms": 14,
       "speed_mbps": 2069.41
+    },
+    {
+      "id": "ovpn-d67b22a1ada718a6",
+      "filename": "mehdisedighinasab-Japan-1481-TCP-1503.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1503,
+      "transport": "TCP",
+      "server": "124.211.137.10",
+      "collected_at": "2026-12-16T16:27:36+00:00",
+      "ping_ms": 7,
+      "speed_mbps": 683.52
     },
     {
       "id": "ovpn-1d534162c386430a",
@@ -3446,19 +3430,6 @@
       "speed_mbps": 2368.09
     },
     {
-      "id": "ovpn-63fc38dcc64e6d59",
-      "filename": "mehdisedighinasab-Japan-1497-TCP-1386.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1386,
-      "transport": "TCP",
-      "server": "126.77.197.226",
-      "collected_at": "2026-12-16T18:27:36+00:00",
-      "ping_ms": 14,
-      "speed_mbps": 6865.18
-    },
-    {
       "id": "ovpn-5c3d93dfc4a6d630",
       "filename": "mehdisedighinasab-Japan-1499-TCP-443.ovpn",
       "country": "Japan",
@@ -3589,6 +3560,19 @@
       "speed_mbps": 5469.42
     },
     {
+      "id": "ovpn-daccc52380585da9",
+      "filename": "mehdisedighinasab-Japan-1509-TCP-1530.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1530,
+      "transport": "TCP",
+      "server": "113.147.90.71",
+      "collected_at": "2026-12-16T20:25:55+00:00",
+      "ping_ms": 3,
+      "speed_mbps": 773.68
+    },
+    {
       "id": "ovpn-71f61e18f7c1ae5c",
       "filename": "mehdisedighinasab-Japan-1512-TCP-1715.ovpn",
       "country": "Japan",
@@ -3691,19 +3675,6 @@
       "collected_at": "2026-12-16T22:25:50+00:00",
       "ping_ms": 7,
       "speed_mbps": 679.12
-    },
-    {
-      "id": "ovpn-5aa258b7dbcbb981",
-      "filename": "mehdisedighinasab-Japan-1524-TCP-1430.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1430,
-      "transport": "TCP",
-      "server": "150.249.190.2",
-      "collected_at": "2026-12-16T22:25:50+00:00",
-      "ping_ms": 3,
-      "speed_mbps": 3009.9
     },
     {
       "id": "ovpn-44e410ada9183162",
@@ -4082,19 +4053,6 @@
       "speed_mbps": 2004.43
     },
     {
-      "id": "ovpn-bc99f060d1b32d58",
-      "filename": "mehdisedighinasab-Japan-1565-TCP-1527.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1527,
-      "transport": "TCP",
-      "server": "121.109.181.23",
-      "collected_at": "2026-12-17T04:26:36+00:00",
-      "ping_ms": 5,
-      "speed_mbps": 651.21
-    },
-    {
       "id": "ovpn-2bd67464d65eb842",
       "filename": "mehdisedighinasab-Japan-1569-TCP-443.ovpn",
       "country": "Japan",
@@ -4290,19 +4248,6 @@
       "speed_mbps": 564.32
     },
     {
-      "id": "ovpn-5c65e30450e148c5",
-      "filename": "mehdisedighinasab-Japan-1593-TCP-1330.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1330,
-      "transport": "TCP",
-      "server": "126.15.48.113",
-      "collected_at": "2026-12-17T06:27:01+00:00",
-      "ping_ms": 4,
-      "speed_mbps": 3482.03
-    },
-    {
       "id": "ovpn-0acc1032c63637ea",
       "filename": "mehdisedighinasab-Japan-1595-TCP-1909.ovpn",
       "country": "Japan",
@@ -4392,19 +4337,6 @@
       "collected_at": "2026-12-17T08:27:16+00:00",
       "ping_ms": 25,
       "speed_mbps": 984.02
-    },
-    {
-      "id": "ovpn-a455ecfff251db3e",
-      "filename": "mehdisedighinasab-Japan-1604-TCP-995.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 995,
-      "transport": "TCP",
-      "server": "42.146.135.190",
-      "collected_at": "2026-12-17T08:27:16+00:00",
-      "ping_ms": 283,
-      "speed_mbps": 234.46
     },
     {
       "id": "ovpn-d027e79a8d139ca0",
@@ -4511,19 +4443,6 @@
       "speed_mbps": 1502.55
     },
     {
-      "id": "ovpn-fe384f2dc76cd602",
-      "filename": "mehdisedighinasab-Japan-1615-TCP-1948.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1948,
-      "transport": "TCP",
-      "server": "150.249.117.150",
-      "collected_at": "2026-12-17T08:27:16+00:00",
-      "ping_ms": 2,
-      "speed_mbps": 2119.78
-    },
-    {
       "id": "ovpn-6aa941e51ed9960d",
       "filename": "mehdisedighinasab-Japan-1618-TCP-1248.ovpn",
       "country": "Japan",
@@ -4561,19 +4480,6 @@
       "collected_at": "2026-12-17T08:27:16+00:00",
       "ping_ms": 14,
       "speed_mbps": 1195.14
-    },
-    {
-      "id": "ovpn-e773445794c58135",
-      "filename": "mehdisedighinasab-Japan-1621-TCP-1220.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1220,
-      "transport": "TCP",
-      "server": "119.172.27.246",
-      "collected_at": "2026-12-17T08:27:16+00:00",
-      "ping_ms": 27,
-      "speed_mbps": 1793.38
     },
     {
       "id": "ovpn-84ef4f3230ccb73c",
@@ -4639,19 +4545,6 @@
       "collected_at": "2026-12-17T10:27:28+00:00",
       "ping_ms": 11,
       "speed_mbps": 700.93
-    },
-    {
-      "id": "ovpn-b260e08e13cd3ef2",
-      "filename": "mehdisedighinasab-Japan-1632-TCP-1482.ovpn",
-      "country": "Japan",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "port": 1482,
-      "transport": "TCP",
-      "server": "124.45.20.20",
-      "collected_at": "2026-12-17T10:27:28+00:00",
-      "ping_ms": 36,
-      "speed_mbps": 92.25
     },
     {
       "id": "ovpn-df473ff34164776b",
@@ -4810,6 +4703,162 @@
       "speed_mbps": 681.99
     },
     {
+      "id": "ovpn-99d2b43149f03fac",
+      "filename": "mehdisedighinasab-Japan-1651-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.198",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 17,
+      "speed_mbps": 1875.51
+    },
+    {
+      "id": "ovpn-4265f800cc02a4b6",
+      "filename": "mehdisedighinasab-Japan-1652-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.100",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 19,
+      "speed_mbps": 2028.08
+    },
+    {
+      "id": "ovpn-710b51cf39deae7a",
+      "filename": "mehdisedighinasab-Japan-1653-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.32",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 18,
+      "speed_mbps": 2698.72
+    },
+    {
+      "id": "ovpn-9c27b3d9fbad0c86",
+      "filename": "mehdisedighinasab-Japan-1654-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.22",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 21,
+      "speed_mbps": 1938.72
+    },
+    {
+      "id": "ovpn-8085071cf2b39d53",
+      "filename": "mehdisedighinasab-Japan-1655-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.53",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 20,
+      "speed_mbps": 2826.11
+    },
+    {
+      "id": "ovpn-d9c6393180d9e1bf",
+      "filename": "mehdisedighinasab-Japan-1656-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.89",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 22,
+      "speed_mbps": 2194.6
+    },
+    {
+      "id": "ovpn-b0d1bdc1889b7975",
+      "filename": "mehdisedighinasab-Japan-1657-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.92",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 21,
+      "speed_mbps": 1764.06
+    },
+    {
+      "id": "ovpn-71c497619154b811",
+      "filename": "mehdisedighinasab-Japan-1658-TCP-443.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 443,
+      "transport": "TCP",
+      "server": "219.100.37.123",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 14,
+      "speed_mbps": 1695.75
+    },
+    {
+      "id": "ovpn-195c0e5912f7df8a",
+      "filename": "mehdisedighinasab-Japan-1659-TCP-1910.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1910,
+      "transport": "TCP",
+      "server": "133.114.158.248",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 2,
+      "speed_mbps": 3269.73
+    },
+    {
+      "id": "ovpn-84981d0373b8a798",
+      "filename": "mehdisedighinasab-Japan-1662-TCP-1854.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1854,
+      "transport": "TCP",
+      "server": "210.239.229.12",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 23,
+      "speed_mbps": 1069.95
+    },
+    {
+      "id": "ovpn-82bcc9a66710edf9",
+      "filename": "mehdisedighinasab-Japan-1663-TCP-1395.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1395,
+      "transport": "TCP",
+      "server": "220.219.199.157",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 3,
+      "speed_mbps": 4789.5
+    },
+    {
+      "id": "ovpn-8dd5a0ca7e13a2ff",
+      "filename": "mehdisedighinasab-Japan-1664-TCP-1734.ovpn",
+      "country": "Japan",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "port": 1734,
+      "transport": "TCP",
+      "server": "202.157.252.10",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 4,
+      "speed_mbps": 7586.16
+    },
+    {
       "id": "ovpn-3e17d0a21c6343cc",
       "filename": "mehdisedighinasab-Kyrgyzstan-2-TCP-1194.ovpn",
       "country": "Kyrgyzstan",
@@ -4965,6 +5014,19 @@
       "speed_mbps": 968.02
     },
     {
+      "id": "ovpn-9ca1030d6a8de110",
+      "filename": "mehdisedighinasab-Russia-258-TCP-995.ovpn",
+      "country": "Russia",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "port": 995,
+      "transport": "TCP",
+      "server": "95.78.217.254",
+      "collected_at": "2026-12-14T22:25:41+00:00",
+      "ping_ms": 56,
+      "speed_mbps": 468.09
+    },
+    {
       "id": "ovpn-c5c4df1087fbf0f2",
       "filename": "mehdisedighinasab-Russia-262-TCP-1525.ovpn",
       "country": "Russia",
@@ -4991,31 +5053,6 @@
       "speed_mbps": 272.46
     },
     {
-      "id": "ovpn-f9463ccc60ae404e",
-      "filename": "mehdisedighinasab-Russia-269-TCP-1229.ovpn",
-      "country": "Russia",
-      "country_code": "RU",
-      "flag": "🇷🇺",
-      "port": 1229,
-      "transport": "TCP",
-      "server": "176.209.246.33",
-      "collected_at": "2026-12-15T04:25:38+00:00",
-      "ping_ms": 71,
-      "speed_mbps": 1598.37
-    },
-    {
-      "id": "ovpn-43fec84e485376f7",
-      "filename": "mehdisedighinasab-Russia-275-TCP-1740.ovpn",
-      "country": "Russia",
-      "country_code": "RU",
-      "flag": "🇷🇺",
-      "port": 1740,
-      "transport": "TCP",
-      "server": "77.35.118.197",
-      "collected_at": "2026-12-15T08:26:31+00:00",
-      "speed_mbps": 2642.45
-    },
-    {
       "id": "ovpn-7fd2f5ae413fb55f",
       "filename": "mehdisedighinasab-Russia-280-TCP-1227.ovpn",
       "country": "Russia",
@@ -5027,32 +5064,6 @@
       "collected_at": "2026-12-15T11:31:35+00:00",
       "ping_ms": 43,
       "speed_mbps": 2203.15
-    },
-    {
-      "id": "ovpn-30b65b15c2dd4e80",
-      "filename": "mehdisedighinasab-Russia-281-TCP-1744.ovpn",
-      "country": "Russia",
-      "country_code": "RU",
-      "flag": "🇷🇺",
-      "port": 1744,
-      "transport": "TCP",
-      "server": "77.35.6.164",
-      "collected_at": "2026-12-15T11:31:35+00:00",
-      "ping_ms": 1,
-      "speed_mbps": 2225.58
-    },
-    {
-      "id": "ovpn-4bea88878d58b377",
-      "filename": "mehdisedighinasab-Russia-282-TCP-1618.ovpn",
-      "country": "Russia",
-      "country_code": "RU",
-      "flag": "🇷🇺",
-      "port": 1618,
-      "transport": "TCP",
-      "server": "62.148.134.183",
-      "collected_at": "2026-12-15T11:31:35+00:00",
-      "ping_ms": 30,
-      "speed_mbps": 539.43
     },
     {
       "id": "ovpn-eb58cd13e552caf4",
@@ -5144,6 +5155,19 @@
       "collected_at": "2026-12-15T18:26:43+00:00",
       "ping_ms": 41,
       "speed_mbps": 493.55
+    },
+    {
+      "id": "ovpn-8cbb078e2bb14149",
+      "filename": "mehdisedighinasab-Russia-303-TCP-1389.ovpn",
+      "country": "Russia",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "port": 1389,
+      "transport": "TCP",
+      "server": "77.35.157.156",
+      "collected_at": "2026-12-15T18:26:43+00:00",
+      "ping_ms": 121,
+      "speed_mbps": 354.8
     },
     {
       "id": "ovpn-7bfcd8f7608342b7",
@@ -5430,6 +5454,19 @@
       "speed_mbps": 386.6
     },
     {
+      "id": "ovpn-5935517030876395",
+      "filename": "mehdisedighinasab-Russia-380-TCP-1622.ovpn",
+      "country": "Russia",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "port": 1622,
+      "transport": "TCP",
+      "server": "94.190.111.171",
+      "collected_at": "2026-12-16T22:25:50+00:00",
+      "ping_ms": 57,
+      "speed_mbps": 1279.3
+    },
+    {
       "id": "ovpn-8995bd3760a294d7",
       "filename": "mehdisedighinasab-Russia-382-TCP-1243.ovpn",
       "country": "Russia",
@@ -5466,6 +5503,19 @@
       "collected_at": "2026-12-17T00:09:00+00:00",
       "ping_ms": 139,
       "speed_mbps": 749.95
+    },
+    {
+      "id": "ovpn-ff8523587b29110b",
+      "filename": "mehdisedighinasab-Russia-385-TCP-1535.ovpn",
+      "country": "Russia",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "port": 1535,
+      "transport": "TCP",
+      "server": "46.48.7.39",
+      "collected_at": "2026-12-17T00:09:01+00:00",
+      "ping_ms": 39,
+      "speed_mbps": 410.49
     },
     {
       "id": "ovpn-af51e5c83ab2851a",
@@ -5871,6 +5921,19 @@
       "speed_mbps": 711.51
     },
     {
+      "id": "ovpn-c7354f3c9c9888da",
+      "filename": "mehdisedighinasab-South-Korea-1039-TCP-1832.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1832,
+      "transport": "TCP",
+      "server": "183.102.156.132",
+      "collected_at": "2026-12-15T02:25:36+00:00",
+      "ping_ms": 31,
+      "speed_mbps": 675.79
+    },
+    {
       "id": "ovpn-ce977dd481fed6bd",
       "filename": "mehdisedighinasab-South-Korea-1042-TCP-443.ovpn",
       "country": "South-Korea",
@@ -5960,19 +6023,6 @@
       "collected_at": "2026-12-15T04:25:38+00:00",
       "ping_ms": 30,
       "speed_mbps": 4692.89
-    },
-    {
-      "id": "ovpn-0a8e82acd46fc855",
-      "filename": "mehdisedighinasab-South-Korea-1051-TCP-995.ovpn",
-      "country": "South-Korea",
-      "country_code": "KR",
-      "flag": "🇰🇷",
-      "port": 995,
-      "transport": "TCP",
-      "server": "220.86.91.202",
-      "collected_at": "2026-12-15T04:25:38+00:00",
-      "ping_ms": 30,
-      "speed_mbps": 3557.0
     },
     {
       "id": "ovpn-27c5594c2ec4ee2c",
@@ -6090,19 +6140,6 @@
       "collected_at": "2026-12-15T06:26:31+00:00",
       "ping_ms": 33,
       "speed_mbps": 2177.87
-    },
-    {
-      "id": "ovpn-ae3a854b7cd3a1e9",
-      "filename": "mehdisedighinasab-South-Korea-1076-TCP-1399.ovpn",
-      "country": "South-Korea",
-      "country_code": "KR",
-      "flag": "🇰🇷",
-      "port": 1399,
-      "transport": "TCP",
-      "server": "122.45.85.211",
-      "collected_at": "2026-12-15T06:26:31+00:00",
-      "ping_ms": 47,
-      "speed_mbps": 805.94
     },
     {
       "id": "ovpn-b21b7cd4d195ae0d",
@@ -6755,19 +6792,6 @@
       "speed_mbps": 245.99
     },
     {
-      "id": "ovpn-4bad49d05c8d1c89",
-      "filename": "mehdisedighinasab-South-Korea-1175-TCP-1910.ovpn",
-      "country": "South-Korea",
-      "country_code": "KR",
-      "flag": "🇰🇷",
-      "port": 1910,
-      "transport": "TCP",
-      "server": "61.252.235.46",
-      "collected_at": "2026-12-15T20:27:13+00:00",
-      "ping_ms": 40,
-      "speed_mbps": 733.62
-    },
-    {
       "id": "ovpn-5292b50d8e87c0ad",
       "filename": "mehdisedighinasab-South-Korea-1180-TCP-995.ovpn",
       "country": "South-Korea",
@@ -6857,6 +6881,19 @@
       "collected_at": "2026-12-15T22:26:29+00:00",
       "ping_ms": 32,
       "speed_mbps": 2325.6
+    },
+    {
+      "id": "ovpn-c6c761d843f8ca70",
+      "filename": "mehdisedighinasab-South-Korea-1191-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "211.224.97.181",
+      "collected_at": "2026-12-15T22:26:29+00:00",
+      "ping_ms": 25,
+      "speed_mbps": 2849.96
     },
     {
       "id": "ovpn-524421df37cf7d66",
@@ -6961,6 +6998,19 @@
       "collected_at": "2026-12-16T00:26:47+00:00",
       "ping_ms": 26,
       "speed_mbps": 3446.19
+    },
+    {
+      "id": "ovpn-2b7b4322e2afdcfb",
+      "filename": "mehdisedighinasab-South-Korea-1210-TCP-1357.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1357,
+      "transport": "TCP",
+      "server": "183.97.229.67",
+      "collected_at": "2026-12-16T00:26:47+00:00",
+      "ping_ms": 32,
+      "speed_mbps": 2166.52
     },
     {
       "id": "ovpn-994833f49b2b4e57",
@@ -7336,6 +7386,19 @@
       "collected_at": "2026-12-16T06:02:50+00:00",
       "ping_ms": 29,
       "speed_mbps": 704.98
+    },
+    {
+      "id": "ovpn-517e776392bc4f52",
+      "filename": "mehdisedighinasab-South-Korea-1260-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "220.84.171.246",
+      "collected_at": "2026-12-16T06:02:50+00:00",
+      "ping_ms": 26,
+      "speed_mbps": 734.41
     },
     {
       "id": "ovpn-bec48c262fbe8345",
@@ -7726,6 +7789,19 @@
       "collected_at": "2026-12-16T12:27:08+00:00",
       "ping_ms": 40,
       "speed_mbps": 771.41
+    },
+    {
+      "id": "ovpn-894f205fec5d1174",
+      "filename": "mehdisedighinasab-South-Korea-1314-TCP-1226.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1226,
+      "transport": "TCP",
+      "server": "39.114.155.106",
+      "collected_at": "2026-12-16T12:27:08+00:00",
+      "ping_ms": 36,
+      "speed_mbps": 3067.51
     },
     {
       "id": "ovpn-bcfc8c6892281fd9",
@@ -8142,6 +8218,19 @@
       "speed_mbps": 3613.02
     },
     {
+      "id": "ovpn-aeecbd110faa0ac5",
+      "filename": "mehdisedighinasab-South-Korea-1365-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "211.174.70.31",
+      "collected_at": "2026-12-16T18:27:36+00:00",
+      "ping_ms": 27,
+      "speed_mbps": 6298.95
+    },
+    {
       "id": "ovpn-bbaaa0e537160245",
       "filename": "mehdisedighinasab-South-Korea-1366-TCP-1435.ovpn",
       "country": "South-Korea",
@@ -8335,6 +8424,19 @@
       "collected_at": "2026-12-16T22:25:50+00:00",
       "ping_ms": 38,
       "speed_mbps": 763.6
+    },
+    {
+      "id": "ovpn-5c84ebf2ec2ed180",
+      "filename": "mehdisedighinasab-South-Korea-1390-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "14.54.147.125",
+      "collected_at": "2026-12-16T22:25:50+00:00",
+      "ping_ms": 34,
+      "speed_mbps": 2037.34
     },
     {
       "id": "ovpn-fd450fdbfeec1366",
@@ -8607,6 +8709,19 @@
       "collected_at": "2026-12-17T04:26:36+00:00",
       "ping_ms": 30,
       "speed_mbps": 3767.49
+    },
+    {
+      "id": "ovpn-3bc1b2872d54d048",
+      "filename": "mehdisedighinasab-South-Korea-1432-TCP-1776.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1776,
+      "transport": "TCP",
+      "server": "124.28.79.39",
+      "collected_at": "2026-12-17T04:26:36+00:00",
+      "ping_ms": 34,
+      "speed_mbps": 751.51
     },
     {
       "id": "ovpn-179df8870854d2a3",
@@ -9220,6 +9335,175 @@
       "speed_mbps": 340.55
     },
     {
+      "id": "ovpn-d4c1c2784812c9e1",
+      "filename": "mehdisedighinasab-South-Korea-1506-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "59.5.245.64",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 31,
+      "speed_mbps": 330.33
+    },
+    {
+      "id": "ovpn-87454a1254dab0c6",
+      "filename": "mehdisedighinasab-South-Korea-1507-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "221.163.54.203",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 27,
+      "speed_mbps": 939.16
+    },
+    {
+      "id": "ovpn-0ff87045117a1709",
+      "filename": "mehdisedighinasab-South-Korea-1508-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "175.198.88.13",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 31,
+      "speed_mbps": 1242.56
+    },
+    {
+      "id": "ovpn-afa3501426cf3fda",
+      "filename": "mehdisedighinasab-South-Korea-1509-TCP-1491.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1491,
+      "transport": "TCP",
+      "server": "1.239.107.78",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 95,
+      "speed_mbps": 1932.28
+    },
+    {
+      "id": "ovpn-4d36e44638f6accf",
+      "filename": "mehdisedighinasab-South-Korea-1510-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "211.105.120.90",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 26,
+      "speed_mbps": 257.88
+    },
+    {
+      "id": "ovpn-e7f71d8059b6c238",
+      "filename": "mehdisedighinasab-South-Korea-1512-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "183.96.51.84",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 27,
+      "speed_mbps": 2877.78
+    },
+    {
+      "id": "ovpn-ab09c5510c6d976a",
+      "filename": "mehdisedighinasab-South-Korea-1513-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "59.17.93.41",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 30,
+      "speed_mbps": 1663.61
+    },
+    {
+      "id": "ovpn-ff2579705e9942bd",
+      "filename": "mehdisedighinasab-South-Korea-1514-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "183.109.101.212",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 33,
+      "speed_mbps": 566.28
+    },
+    {
+      "id": "ovpn-805a19d82a2e5180",
+      "filename": "mehdisedighinasab-South-Korea-1515-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "61.78.218.243",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 26,
+      "speed_mbps": 3632.63
+    },
+    {
+      "id": "ovpn-7f7b973c99c67562",
+      "filename": "mehdisedighinasab-South-Korea-1517-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "211.38.202.213",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 26,
+      "speed_mbps": 4306.54
+    },
+    {
+      "id": "ovpn-8a572b8c0256dcc2",
+      "filename": "mehdisedighinasab-South-Korea-1518-TCP-1308.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1308,
+      "transport": "TCP",
+      "server": "1.225.40.245",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 31,
+      "speed_mbps": 702.52
+    },
+    {
+      "id": "ovpn-1af0da1d84de8f3e",
+      "filename": "mehdisedighinasab-South-Korea-1519-TCP-1662.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1662,
+      "transport": "TCP",
+      "server": "39.125.44.203",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 30,
+      "speed_mbps": 639.83
+    },
+    {
+      "id": "ovpn-94ef5ad5ade33559",
+      "filename": "mehdisedighinasab-South-Korea-1523-TCP-995.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 995,
+      "transport": "TCP",
+      "server": "39.120.100.98",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 30,
+      "speed_mbps": 2032.32
+    },
+    {
       "id": "ovpn-673ef38b254231fd",
       "filename": "mehdisedighinasab-South-Korea-940-TCP-1467.ovpn",
       "country": "South-Korea",
@@ -9322,6 +9606,19 @@
       "collected_at": "2026-12-14T14:06:59+00:00",
       "ping_ms": 28,
       "speed_mbps": 742.13
+    },
+    {
+      "id": "ovpn-e3595ca35932e6e6",
+      "filename": "mehdisedighinasab-South-Korea-950-TCP-1812.ovpn",
+      "country": "South-Korea",
+      "country_code": "KR",
+      "flag": "🇰🇷",
+      "port": 1812,
+      "transport": "TCP",
+      "server": "115.86.228.52",
+      "collected_at": "2026-12-14T14:06:59+00:00",
+      "ping_ms": 48,
+      "speed_mbps": 331.5
     },
     {
       "id": "ovpn-e122b9a320ce8918",
@@ -9439,19 +9736,6 @@
       "collected_at": "2026-12-14T16:25:40+00:00",
       "ping_ms": 33,
       "speed_mbps": 3113.12
-    },
-    {
-      "id": "ovpn-28860b29564d0fcd",
-      "filename": "mehdisedighinasab-South-Korea-979-TCP-995.ovpn",
-      "country": "South-Korea",
-      "country_code": "KR",
-      "flag": "🇰🇷",
-      "port": 995,
-      "transport": "TCP",
-      "server": "120.142.213.196",
-      "collected_at": "2026-12-14T16:25:40+00:00",
-      "ping_ms": 39,
-      "speed_mbps": 124.16
     },
     {
       "id": "ovpn-1674036573b8ddd5",
@@ -9766,19 +10050,6 @@
       "speed_mbps": 2606.47
     },
     {
-      "id": "ovpn-0bd3abf58ac2f699",
-      "filename": "mehdisedighinasab-Thailand-224-TCP-1705.ovpn",
-      "country": "Thailand",
-      "country_code": "TH",
-      "flag": "🇹🇭",
-      "port": 1705,
-      "transport": "TCP",
-      "server": "180.183.149.172",
-      "collected_at": "2026-12-16T14:26:55+00:00",
-      "ping_ms": 7,
-      "speed_mbps": 2999.86
-    },
-    {
       "id": "ovpn-260e70b13747b923",
       "filename": "mehdisedighinasab-Thailand-236-TCP-1289.ovpn",
       "country": "Thailand",
@@ -9842,6 +10113,32 @@
       "collected_at": "2026-12-17T12:27:48+00:00",
       "ping_ms": 6,
       "speed_mbps": 1713.7
+    },
+    {
+      "id": "ovpn-82502ac08b879e68",
+      "filename": "mehdisedighinasab-Ukraine-5-TCP-1275.ovpn",
+      "country": "Ukraine",
+      "country_code": "UA",
+      "flag": "🇺🇦",
+      "port": 1275,
+      "transport": "TCP",
+      "server": "109.254.15.176",
+      "collected_at": "2026-12-14T14:06:59+00:00",
+      "ping_ms": 39,
+      "speed_mbps": 147.31
+    },
+    {
+      "id": "ovpn-50628363a2600b28",
+      "filename": "mehdisedighinasab-United-Arab-Emirates-8-TCP-992.ovpn",
+      "country": "United-Arab-Emirates",
+      "country_code": "AE",
+      "flag": "🇦🇪",
+      "port": 992,
+      "transport": "TCP",
+      "server": "2.50.168.139",
+      "collected_at": "2026-12-15T16:26:40+00:00",
+      "ping_ms": 6,
+      "speed_mbps": 581.83
     },
     {
       "id": "ovpn-8eba5b7ac67ebb6a",
@@ -9989,6 +10286,19 @@
       "speed_mbps": 436.0
     },
     {
+      "id": "ovpn-e34770aaa4923d6f",
+      "filename": "mehdisedighinasab-United-States-104-TCP-1976.ovpn",
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "port": 1976,
+      "transport": "TCP",
+      "server": "24.63.175.35",
+      "collected_at": "2026-12-16T04:26:53+00:00",
+      "ping_ms": 23,
+      "speed_mbps": 518.14
+    },
+    {
       "id": "ovpn-213e556d546565b3",
       "filename": "mehdisedighinasab-United-States-109-TCP-995.ovpn",
       "country": "United-States",
@@ -10013,19 +10323,6 @@
       "collected_at": "2026-12-16T22:25:50+00:00",
       "ping_ms": 14,
       "speed_mbps": 1504.03
-    },
-    {
-      "id": "ovpn-4aaea7c4abc76199",
-      "filename": "mehdisedighinasab-United-States-118-TCP-1382.ovpn",
-      "country": "United-States",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "port": 1382,
-      "transport": "TCP",
-      "server": "72.49.184.203",
-      "collected_at": "2026-12-17T02:26:59+00:00",
-      "ping_ms": 15,
-      "speed_mbps": 1969.78
     },
     {
       "id": "ovpn-e9ad44603d05d865",
@@ -10084,6 +10381,17 @@
       "transport": "UDP",
       "server": "147.135.37.178",
       "collected_at": "2026-12-15T06:26:14+00:00"
+    },
+    {
+      "id": "ovpn-89cd142d29371aa6",
+      "filename": "mehdisedighinasab-United-States-2-UDP-53.ovpn",
+      "country": "United-States",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "port": 53,
+      "transport": "UDP",
+      "server": "147.135.37.178",
+      "collected_at": "2026-12-15T06:26:13+00:00"
     },
     {
       "id": "ovpn-9f04ee282d0c6d57",
@@ -10280,19 +10588,6 @@
       "speed_mbps": 2093.04
     },
     {
-      "id": "ovpn-15942bd0bd818c74",
-      "filename": "mehdisedighinasab-Vietnam-58-TCP-1368.ovpn",
-      "country": "Vietnam",
-      "country_code": "VN",
-      "flag": "🇻🇳",
-      "port": 1368,
-      "transport": "TCP",
-      "server": "118.71.204.136",
-      "collected_at": "2026-12-15T06:26:31+00:00",
-      "ping_ms": 25,
-      "speed_mbps": 2913.55
-    },
-    {
       "id": "ovpn-b73640f840deedcb",
       "filename": "mehdisedighinasab-Vietnam-61-TCP-1716.ovpn",
       "country": "Vietnam",
@@ -10356,6 +10651,19 @@
       "collected_at": "2026-12-16T08:26:54+00:00",
       "ping_ms": 29,
       "speed_mbps": 4505.62
+    },
+    {
+      "id": "ovpn-9b0ce620a940861f",
+      "filename": "mehdisedighinasab-Vietnam-74-TCP-1396.ovpn",
+      "country": "Vietnam",
+      "country_code": "VN",
+      "flag": "🇻🇳",
+      "port": 1396,
+      "transport": "TCP",
+      "server": "118.70.180.136",
+      "collected_at": "2026-12-16T20:25:55+00:00",
+      "ping_ms": 20,
+      "speed_mbps": 1400.63
     },
     {
       "id": "ovpn-1e19b28c631b7d62",
@@ -10486,6 +10794,19 @@
       "collected_at": "2026-12-17T06:27:01+00:00",
       "ping_ms": 27,
       "speed_mbps": 1262.79
+    },
+    {
+      "id": "ovpn-ec9a1fd58b0338fb",
+      "filename": "mehdisedighinasab-Vietnam-89-TCP-1317.ovpn",
+      "country": "Vietnam",
+      "country_code": "VN",
+      "flag": "🇻🇳",
+      "port": 1317,
+      "transport": "TCP",
+      "server": "42.118.81.70",
+      "collected_at": "2026-12-17T13:06:46+00:00",
+      "ping_ms": 38,
+      "speed_mbps": 2050.57
     }
   ]
 }
